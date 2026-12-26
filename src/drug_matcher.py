@@ -7,10 +7,12 @@ from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 import re
+import sqlite3
 
 from rapidfuzz import fuzz, process
 
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "indian_medicines.csv"
+DB_PATH = Path(__file__).resolve().parent.parent / "data" / "medicines_india.db"
 
 # Tokens where trailing digits are part of the canonical name (vitamins, omega, CoQ10).
 _PROTECTED_ALNUM = {"d3", "b12", "b6", "b1", "q10", "t-98", "3"}
@@ -113,6 +115,89 @@ def get_all_drug_names() -> list[str]:
     return [e.drug_name for e in load_medicines()]
 
 
+def _lookup_fts_brand(query: str) -> DrugMatch | None:
+    """Exact/prefix brand lookup across the 241k SQLite FTS5 catalog (handles Pan-D, Montair LC, Zerodol SP)."""
+    if not DB_PATH.exists():
+        return None
+    tokens = re.findall(r"[A-Za-z0-9]+", query)
+    if not tokens or len(query.strip()) < 3:
+        return None
+    # Strip trailing release suffixes so 'Glycomet SR' still hits FTS cleanly
+    search_tokens = [t for t in tokens if t.lower() not in {"sr", "er", "xr", "mr", "dr", "pr", "tab", "cap"}]
+    if not search_tokens:
+        return None
+    fts_expr = " AND ".join(f'clean_name:"{t}"*' for t in search_tokens[:4])
+    exact_expr = " AND ".join(f'clean_name:"{t}"' for t in search_tokens[:4])
+    conn = sqlite3.connect(f"file:{DB_PATH.as_posix()}?mode=ro", uri=True, check_same_thread=False)
+    conn.row_factory = sqlite3.Row
+    try:
+        rows = conn.execute(
+            "SELECT m.clean_name, m.salt_composition, m.is_tablet "
+            "FROM medicines_fts f JOIN medicines m ON m.id = f.rowid "
+            "WHERE medicines_fts MATCH ? "
+            "ORDER BY m.is_tablet DESC, length(m.clean_name) ASC LIMIT 40",
+            (exact_expr,),
+        ).fetchall()
+        if not rows:
+            rows = conn.execute(
+                "SELECT m.clean_name, m.salt_composition, m.is_tablet "
+                "FROM medicines_fts f JOIN medicines m ON m.id = f.rowid "
+                "WHERE medicines_fts MATCH ? "
+                "ORDER BY m.is_tablet DESC, length(m.clean_name) ASC LIMIT 40",
+                (fts_expr,),
+            ).fetchall()
+    except sqlite3.OperationalError:
+        return None
+    finally:
+        conn.close()
+    if not rows:
+        return None
+
+    ql = query.strip().lower()
+    best_row = None
+    best_score = 0.0
+    for r in rows:
+        cn = str(r["clean_name"]).strip()
+        core = re.sub(
+            r"\s+(?:tablet|capsule|syrup|suspension)s?(?:\s+(?:pr|sr|er|xr|mr|dr|dt|md|cr|od))?$",
+            "",
+            cn,
+            flags=re.I,
+        ).strip()
+        core_low = core.lower()
+        # Require full query match (with hyphen/space normalized) so we never match random unrelated drugs
+        sc = max(
+            fuzz.ratio(ql, core_low),
+            fuzz.ratio(ql.replace("-", " "), core_low.replace("-", " ")),
+        )
+        if sc > best_score:
+            best_score = sc
+            best_row = (core, str(r["salt_composition"]).strip(), int(r["is_tablet"]))
+
+    if not best_row or best_score < 78.0:
+        return None
+    name, salt, is_tab = best_row
+    suggestions = []
+    for r in rows:
+        cn = str(r["clean_name"]).strip()
+        if cn not in suggestions:
+            suggestions.append(cn)
+        if len(suggestions) == 3:
+            break
+    return DrugMatch(
+        raw_input=query,
+        repaired_input=query,
+        matched_name=name,
+        canonical_name=name,
+        category="Indian Brand" if salt else "Medicine",
+        default_form="tablet" if is_tab else "syrup",
+        typical_meal_hint="",
+        score=round(min(100.0, best_score), 1),
+        matched_via_alias=False,
+        top_suggestions=suggestions,
+    )
+
+
 def match_drug_name(raw_candidate: str) -> DrugMatch:
     """Fuzzy-match a candidate drug phrase against the 150-drug CSV using RapidFuzz."""
     raw_clean = re.sub(r"\s+", " ", raw_candidate).strip(" .,:;|/-")
@@ -153,6 +238,13 @@ def match_drug_name(raw_candidate: str) -> DrugMatch:
     ranked = sorted(scored_map.items(), key=lambda kv: kv[1], reverse=True)
     best_name, best_score = ranked[0]
     entry, via_alias = index[best_name.lower()]
+
+    # Cross-check the 241k Indian medicines FTS5 DB for brand/combo names missing from the 150-drug CSV
+    # (e.g. Pan-D, Montair LC, Zerodol SP, Telma 40, Augmentin 625)
+    if best_score < 92.0 or "-" in repaired or len(repaired.split()) >= 2:
+        fts_hit = _lookup_fts_brand(repaired)
+        if fts_hit is not None and fts_hit.score >= max(best_score, 85.0):
+            return fts_hit
 
     # Deduplicate canonical suggestions for caregiver dropdown.
     suggestions: list[str] = []

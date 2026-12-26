@@ -1,0 +1,13 @@
+{
+  "dataset": "lance-format/handwriting-ocr (Doctor's Handwritten Prescription BD)",
+  "n_classes": 78,
+  "n_train": 3120,
+  "n_val": 780,
+  "n_test": 780,
+  "epochs": 15,
+  "best_epoch": 14,
+  "val_top1_pct": 96.41,
+  "test_top1_pct": 90.64,
+  "test_top3_pct": 95.26,
+  "elapsed_seconds": 829.9
+}

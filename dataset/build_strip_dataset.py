@@ -77,17 +77,17 @@ def main() -> None:
     tabs[["name", "brand_family", "composition", "uses", "side_effects", "image_url"]].to_csv(catalog_path, index=False)
     print(f"Saved {len(tabs)} real tablet/capsule entries (with side effects) -> {catalog_path}", flush=True)
 
-    # Select up to 100 brand families: priority brands (>= 4 rows), then highest-count remaining (>= 6 rows)
+    # Select up to 250 brand families: priority brands (>= 4 rows), then highest-count remaining (>= 4 rows)
     vc = tabs["brand_family"].value_counts()
     selected: list[str] = []
     for b in PRIORITY_BRANDS:
         if vc.get(b, 0) >= 4 and b not in selected:
             selected.append(b)
     for b, cnt in vc.items():
-        if len(selected) >= 100:
+        if len(selected) >= 250:
             break
         b_str = str(b)
-        if cnt >= 6 and b_str not in selected:
+        if cnt >= 4 and b_str not in selected:
             selected.append(b_str)
 
     print(f"Selected {len(selected)} brand families. Downloading real strip photos...", flush=True)

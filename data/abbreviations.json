@@ -59,12 +59,12 @@
     "AC": {
       "label": "Before meals (AC)",
       "short": "Before meals",
-      "aliases": ["AC", "A.C.", "BEFORE MEALS", "BEFORE MEAL", "BEFORE FOOD", "EMPTY STOMACH", "BF", "BEFORE BREAKFAST"]
+      "aliases": ["AC", "A.C.", "BEFORE MEALS", "BEFORE MEAL", "BEFORE FOOD", "EMPTY STOMACH", "BF", "B/F", "BEF FOOD", "BEFORE BREAKFAST"]
     },
     "PC": {
       "label": "After meals (PC)",
       "short": "After meals",
-      "aliases": ["PC", "P.C.", "AFTER MEALS", "AFTER MEAL", "AFTER FOOD", "WITH FOOD", "WITH MEALS", "AF", "AFTER BREAKFAST", "AFTER LUNCH", "AFTER DINNER"]
+      "aliases": ["PC", "P.C.", "AFTER MEALS", "AFTER MEAL", "AFTER FOOD", "WITH FOOD", "WITH MEALS", "AF", "A/F", "AFT FOOD", "AFTER BREAKFAST", "AFTER LUNCH", "AFTER DINNER"]
     }
   },
   "slots": {

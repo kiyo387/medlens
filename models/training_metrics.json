@@ -3,121 +3,121 @@
   "device": "cuda",
   "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
   "epochs": 18,
-  "elapsed_seconds": 528.4,
-  "n_classes": 100,
-  "n_train_base": 600,
-  "n_val_unseen": 213,
-  "best_epoch": 16,
-  "best_val_top1_pct": 59.15,
-  "best_val_top3_pct": 73.71,
+  "elapsed_seconds": 967.7,
+  "n_classes": 249,
+  "n_train_base": 1078,
+  "n_val_unseen": 452,
+  "best_epoch": 17,
+  "best_val_top1_pct": 51.99,
+  "best_val_top3_pct": 65.49,
   "history": [
     {
       "epoch": 1,
-      "loss": 3.6338,
-      "val_top1": 32.39,
-      "val_top3": 48.36
+      "loss": 4.6398,
+      "val_top1": 22.35,
+      "val_top3": 37.39
     },
     {
       "epoch": 2,
-      "loss": 1.7147,
-      "val_top1": 45.54,
-      "val_top3": 63.85
+      "loss": 2.2857,
+      "val_top1": 38.27,
+      "val_top3": 50.66
     },
     {
       "epoch": 3,
-      "loss": 1.1781,
-      "val_top1": 49.77,
-      "val_top3": 63.38
+      "loss": 1.4538,
+      "val_top1": 41.37,
+      "val_top3": 57.52
     },
     {
       "epoch": 4,
-      "loss": 1.0496,
-      "val_top1": 50.7,
-      "val_top3": 67.14
+      "loss": 1.2373,
+      "val_top1": 46.02,
+      "val_top3": 59.51
     },
     {
       "epoch": 5,
-      "loss": 0.9796,
-      "val_top1": 52.11,
-      "val_top3": 69.01
+      "loss": 1.1349,
+      "val_top1": 46.24,
+      "val_top3": 61.28
     },
     {
       "epoch": 6,
-      "loss": 0.9293,
-      "val_top1": 53.05,
-      "val_top3": 68.08
+      "loss": 1.0863,
+      "val_top1": 47.79,
+      "val_top3": 60.62
     },
     {
       "epoch": 7,
-      "loss": 0.91,
-      "val_top1": 53.99,
-      "val_top3": 70.42
+      "loss": 1.0533,
+      "val_top1": 47.35,
+      "val_top3": 61.73
     },
     {
       "epoch": 8,
-      "loss": 0.8903,
-      "val_top1": 56.34,
-      "val_top3": 71.83
+      "loss": 1.0359,
+      "val_top1": 49.12,
+      "val_top3": 63.5
     },
     {
       "epoch": 9,
-      "loss": 0.8851,
-      "val_top1": 58.22,
-      "val_top3": 75.12
+      "loss": 1.0177,
+      "val_top1": 49.12,
+      "val_top3": 63.5
     },
     {
       "epoch": 10,
-      "loss": 0.8695,
-      "val_top1": 57.75,
-      "val_top3": 72.77
+      "loss": 0.9997,
+      "val_top1": 50.66,
+      "val_top3": 63.94
     },
     {
       "epoch": 11,
-      "loss": 0.859,
-      "val_top1": 55.87,
-      "val_top3": 72.77
+      "loss": 0.991,
+      "val_top1": 50.0,
+      "val_top3": 64.82
     },
     {
       "epoch": 12,
-      "loss": 0.8529,
-      "val_top1": 57.28,
-      "val_top3": 72.3
+      "loss": 0.9811,
+      "val_top1": 50.66,
+      "val_top3": 63.05
     },
     {
       "epoch": 13,
-      "loss": 0.8462,
-      "val_top1": 56.34,
-      "val_top3": 72.3
+      "loss": 0.9696,
+      "val_top1": 50.88,
+      "val_top3": 64.16
     },
     {
       "epoch": 14,
-      "loss": 0.8443,
-      "val_top1": 58.22,
-      "val_top3": 72.3
+      "loss": 0.9655,
+      "val_top1": 50.88,
+      "val_top3": 65.27
     },
     {
       "epoch": 15,
-      "loss": 0.8399,
-      "val_top1": 59.15,
-      "val_top3": 73.71
+      "loss": 0.9582,
+      "val_top1": 51.77,
+      "val_top3": 65.49
     },
     {
       "epoch": 16,
-      "loss": 0.8371,
-      "val_top1": 59.15,
-      "val_top3": 73.71
+      "loss": 0.9561,
+      "val_top1": 51.55,
+      "val_top3": 65.27
     },
     {
       "epoch": 17,
-      "loss": 0.8355,
-      "val_top1": 58.22,
-      "val_top3": 74.65
+      "loss": 0.956,
+      "val_top1": 51.99,
+      "val_top3": 65.49
     },
     {
       "epoch": 18,
-      "loss": 0.8326,
-      "val_top1": 58.69,
-      "val_top3": 73.71
+      "loss": 0.9547,
+      "val_top1": 50.88,
+      "val_top3": 65.04
     }
   ]
 }

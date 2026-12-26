@@ -83,6 +83,18 @@ _FORM_PREFIX_RE = re.compile(
     re.IGNORECASE,
 )
 
+_UNITLESS_STRENGTH_RE = re.compile(
+    r"(?<![A-Za-z0-9\-/])(\d+(?:\.\d+)?)\s*(?:sr|er|xr|mr|dr|dt|md|pr|cr)?(?![A-Za-z0-9\-/])",
+    re.IGNORECASE,
+)
+
+_DURATION_TAIL_RE = re.compile(
+    r"\b(?:x|for)\s*\d+\s*(?:d|day|days|wk|wks|week|weeks|mo|month|months)\b",
+    re.IGNORECASE,
+)
+
+_LEADING_NUM_RE = re.compile(r"^(?:rx[\s.:]*|\d+[.)]\s*)", re.IGNORECASE)
+
 
 @lru_cache(maxsize=1)
 def load_abbreviations() -> dict[str, Any]:
@@ -156,6 +168,16 @@ def _extract_strength(text: str) -> tuple[str, str]:
     """Extract numeric strength (unit & glyph-level O/S/I/l OCR typos only); return (strength, remaining_text)."""
     m = _STRENGTH_RE.search(text)
     if not m:
+        # Handle Indian Rx shorthand without explicit 'mg' (e.g. 'Telma 40 OD', 'Augmentin 625 BD', 'Glycomet 500 SR')
+        for mu in _UNITLESS_STRENGTH_RE.finditer(text):
+            val_str = mu.group(1)
+            try:
+                val = float(val_str)
+            except ValueError:
+                continue
+            if 1.0 <= val <= 1500.0 and val_str not in {"0", "1", "2"}:
+                rem = (text[: mu.start()] + " " + text[mu.end() :]).strip()
+                return f"{val_str} mg", rem
         return "", text
     raw_num = re.sub(r"\s+", "", m.group(1))
     # Require at least one real digit or exact single-char OCR digit alias ('S'->5, 'I'/'l'->1) before unit.
@@ -274,13 +296,14 @@ def parse_medicine_segment(
 ) -> ParsedMedicine | None:
     """Parse one medicine clause into a validated ParsedMedicine with 3-tier safety gating."""
     abbr = load_abbreviations()
-    work = segment.strip()
+    work = _LEADING_NUM_RE.sub("", segment.strip()).strip()
+    work = _DURATION_TAIL_RE.sub(" ", work).strip()
 
     explicit_form, work = _extract_form(work)
-    strength, work = _extract_strength(work)
     freq_code, freq_label, slots, work = _extract_frequency(work, abbr)
     meal_code, meal_label, work = _extract_meal(work, abbr)
     dose_count, work = _extract_dose_count(work, explicit_form or "tablet")
+    strength, work = _extract_strength(work)
 
     # Strip stray punctuation and noise tokens left after extraction.
     work = re.sub(r"\b(daily|per|day|for|days|weeks|months|take|oral|po|stat|each)\b", " ", work, flags=re.I)

@@ -167,16 +167,22 @@ def main() -> None:
             best_score = score
             best_metrics = {"top1": round(top1, 2), "top3": round(top3, 2), "epoch": epoch}
             torch.save(
-                {
-                    "model_name": "efficientnet_b0",
-                    "state_dict": model.state_dict(),
-                    "classes": classes,
-                    "class_meta": splits["class_meta"],
-                    "val_top1": round(top1, 2),
-                    "val_top3": round(top3, 2),
-                    "best_epoch": epoch,
-                },
+                {k: v.detach().cpu().clone() for k, v in model.state_dict().items()},
                 MODELS_DIR / "strip_classifier.pt",
+            )
+            (MODELS_DIR / "strip_classifier_meta.json").write_text(
+                json.dumps(
+                    {
+                        "model_name": "efficientnet_b0",
+                        "classes": classes,
+                        "class_meta": splits["class_meta"],
+                        "val_top1": round(top1, 2),
+                        "val_top3": round(top3, 2),
+                        "best_epoch": epoch,
+                    },
+                    indent=2,
+                ),
+                encoding="utf-8",
             )
 
     elapsed = round(time.perf_counter() - t0, 1)
