@@ -1,0 +1,407 @@
+[
+  {
+    "filename": "bench_01_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Telmisartan 40mg OD AC"
+    ],
+    "expected_text": "Tab. Telmisartan 40mg OD AC",
+    "expected_drugs": [
+      {
+        "drug": "Telmisartan",
+        "strength": "40 mg",
+        "freq": "OD",
+        "meal": "AC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_02_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Metformin 500mg BD PC"
+    ],
+    "expected_text": "Tab. Metformin 500mg BD PC",
+    "expected_drugs": [
+      {
+        "drug": "Metformin",
+        "strength": "500 mg",
+        "freq": "BD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_03_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Atorvastatin 10mg HS"
+    ],
+    "expected_text": "Tab. Atorvastatin 10mg HS",
+    "expected_drugs": [
+      {
+        "drug": "Atorvastatin",
+        "strength": "10 mg",
+        "freq": "HS",
+        "meal": ""
+      }
+    ]
+  },
+  {
+    "filename": "bench_04_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Pantoprazole 40mg OD AC",
+      "Tab. Glimepiride 1mg OD AC"
+    ],
+    "expected_text": "Tab. Pantoprazole 40mg OD AC Tab. Glimepiride 1mg OD AC",
+    "expected_drugs": [
+      {
+        "drug": "Pantoprazole",
+        "strength": "40 mg",
+        "freq": "OD",
+        "meal": "AC"
+      },
+      {
+        "drug": "Glimepiride",
+        "strength": "1 mg",
+        "freq": "OD",
+        "meal": "AC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_05_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Amlodipine 5mg OD PC",
+      "Tab. Ecosprin 75mg OD PC"
+    ],
+    "expected_text": "Tab. Amlodipine 5mg OD PC Tab. Ecosprin 75mg OD PC",
+    "expected_drugs": [
+      {
+        "drug": "Amlodipine",
+        "strength": "5 mg",
+        "freq": "OD",
+        "meal": "PC"
+      },
+      {
+        "drug": "Ecosprin",
+        "strength": "75 mg",
+        "freq": "OD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_06_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Paracetamol 650mg TDS PC"
+    ],
+    "expected_text": "Tab. Paracetamol 650mg TDS PC",
+    "expected_drugs": [
+      {
+        "drug": "Paracetamol",
+        "strength": "650 mg",
+        "freq": "TDS",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_07_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Domperidone 10mg SOS"
+    ],
+    "expected_text": "Tab. Domperidone 10mg SOS",
+    "expected_drugs": [
+      {
+        "drug": "Domperidone",
+        "strength": "10 mg",
+        "freq": "SOS",
+        "meal": ""
+      }
+    ]
+  },
+  {
+    "filename": "bench_08_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Losartan 50mg OD PC",
+      "Tab. Rosuvastatin 20mg HS"
+    ],
+    "expected_text": "Tab. Losartan 50mg OD PC Tab. Rosuvastatin 20mg HS",
+    "expected_drugs": [
+      {
+        "drug": "Losartan",
+        "strength": "50 mg",
+        "freq": "OD",
+        "meal": "PC"
+      },
+      {
+        "drug": "Rosuvastatin",
+        "strength": "20 mg",
+        "freq": "HS",
+        "meal": ""
+      }
+    ]
+  },
+  {
+    "filename": "bench_09_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Cap. Omeprazole 20mg OD AC"
+    ],
+    "expected_text": "Cap. Omeprazole 20mg OD AC",
+    "expected_drugs": [
+      {
+        "drug": "Omeprazole",
+        "strength": "20 mg",
+        "freq": "OD",
+        "meal": "AC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_10_rx.png",
+    "source_type": "rx",
+    "raw_rendered_lines": [
+      "Tab. Clopidogrel 75mg OD PC"
+    ],
+    "expected_text": "Tab. Clopidogrel 75mg OD PC",
+    "expected_drugs": [
+      {
+        "drug": "Clopidogrel",
+        "strength": "75 mg",
+        "freq": "OD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_11_foil.png",
+    "source_type": "foil",
+    "raw_rendered_lines": [
+      "Tab. Telmisartan 40mg OD AC"
+    ],
+    "expected_text": "Tab. Telmisartan 40mg OD AC",
+    "expected_drugs": [
+      {
+        "drug": "Telmisartan",
+        "strength": "40 mg",
+        "freq": "OD",
+        "meal": "AC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_12_foil.png",
+    "source_type": "foil",
+    "raw_rendered_lines": [
+      "Tab. Metformin 500mg BD PC"
+    ],
+    "expected_text": "Tab. Metformin 500mg BD PC",
+    "expected_drugs": [
+      {
+        "drug": "Metformin",
+        "strength": "500 mg",
+        "freq": "BD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_13_foil.png",
+    "source_type": "foil",
+    "raw_rendered_lines": [
+      "Tab. Atenolol 50mg OD PC"
+    ],
+    "expected_text": "Tab. Atenolol 50mg OD PC",
+    "expected_drugs": [
+      {
+        "drug": "Atenolol",
+        "strength": "50 mg",
+        "freq": "OD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_14_foil.png",
+    "source_type": "foil",
+    "raw_rendered_lines": [
+      "Tab. Ramipril 5mg OD PC"
+    ],
+    "expected_text": "Tab. Ramipril 5mg OD PC",
+    "expected_drugs": [
+      {
+        "drug": "Ramipril",
+        "strength": "5 mg",
+        "freq": "OD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_15_foil.png",
+    "source_type": "foil",
+    "raw_rendered_lines": [
+      "Tab. Gliclazide 60mg OD AC"
+    ],
+    "expected_text": "Tab. Gliclazide 60mg OD AC",
+    "expected_drugs": [
+      {
+        "drug": "Gliclazide",
+        "strength": "60 mg",
+        "freq": "OD",
+        "meal": "AC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_16_foil.png",
+    "source_type": "foil",
+    "raw_rendered_lines": [
+      "Tab. Sitagliptin 100mg OD PC"
+    ],
+    "expected_text": "Tab. Sitagliptin 100mg OD PC",
+    "expected_drugs": [
+      {
+        "drug": "Sitagliptin",
+        "strength": "100 mg",
+        "freq": "OD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_17_foil.png",
+    "source_type": "foil",
+    "raw_rendered_lines": [
+      "Tab. Rabeprazole 20mg OD AC"
+    ],
+    "expected_text": "Tab. Rabeprazole 20mg OD AC",
+    "expected_drugs": [
+      {
+        "drug": "Rabeprazole",
+        "strength": "20 mg",
+        "freq": "OD",
+        "meal": "AC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_18_carton.png",
+    "source_type": "carton",
+    "raw_rendered_lines": [
+      "Tab. Azithromycin 500mg 1-0-0 PC"
+    ],
+    "expected_text": "Tab. Azithromycin 500mg 1-0-0 PC",
+    "expected_drugs": [
+      {
+        "drug": "Azithromycin",
+        "strength": "500 mg",
+        "freq": "OD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_19_carton.png",
+    "source_type": "carton",
+    "raw_rendered_lines": [
+      "Tab. Cefixime 200mg 1-0-1 PC"
+    ],
+    "expected_text": "Tab. Cefixime 200mg 1-0-1 PC",
+    "expected_drugs": [
+      {
+        "drug": "Cefixime",
+        "strength": "200 mg",
+        "freq": "BD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_20_carton.png",
+    "source_type": "carton",
+    "raw_rendered_lines": [
+      "Cap. Amoxicillin 500mg 1-1-1 PC"
+    ],
+    "expected_text": "Cap. Amoxicillin 500mg 1-1-1 PC",
+    "expected_drugs": [
+      {
+        "drug": "Amoxicillin",
+        "strength": "500 mg",
+        "freq": "TDS",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_21_carton.png",
+    "source_type": "carton",
+    "raw_rendered_lines": [
+      "Tab. Vitamin C 500mg OD PC"
+    ],
+    "expected_text": "Tab. Vitamin C 500mg OD PC",
+    "expected_drugs": [
+      {
+        "drug": "Vitamin C",
+        "strength": "500 mg",
+        "freq": "OD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_22_glare.png",
+    "source_type": "glare",
+    "raw_rendered_lines": [
+      "Tab. Metf0rmin 500mg BD PC"
+    ],
+    "expected_text": "Tab. Metformin 500mg BD PC",
+    "expected_drugs": [
+      {
+        "drug": "Metformin",
+        "strength": "500 mg",
+        "freq": "BD",
+        "meal": "PC"
+      }
+    ]
+  },
+  {
+    "filename": "bench_23_glare.png",
+    "source_type": "glare",
+    "raw_rendered_lines": [
+      "Tab. At0rvastatin 10mg HS"
+    ],
+    "expected_text": "Tab. Atorvastatin 10mg HS",
+    "expected_drugs": [
+      {
+        "drug": "Atorvastatin",
+        "strength": "10 mg",
+        "freq": "HS",
+        "meal": ""
+      }
+    ]
+  },
+  {
+    "filename": "bench_24_glare.png",
+    "source_type": "glare",
+    "raw_rendered_lines": [
+      "Tab. Pantoprazole 40mg OD AC"
+    ],
+    "expected_text": "Tab. Pantoprazole 40mg OD AC",
+    "expected_drugs": [
+      {
+        "drug": "Pantoprazole",
+        "strength": "40 mg",
+        "freq": "OD",
+        "meal": "AC"
+      }
+    ]
+  }
+]

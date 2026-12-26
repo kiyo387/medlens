@@ -1,0 +1,123 @@
+{
+  "architecture": "EfficientNet-B0 (ImageNet pretrained + fine-tuned)",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "epochs": 18,
+  "elapsed_seconds": 528.4,
+  "n_classes": 100,
+  "n_train_base": 600,
+  "n_val_unseen": 213,
+  "best_epoch": 16,
+  "best_val_top1_pct": 59.15,
+  "best_val_top3_pct": 73.71,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.6338,
+      "val_top1": 32.39,
+      "val_top3": 48.36
+    },
+    {
+      "epoch": 2,
+      "loss": 1.7147,
+      "val_top1": 45.54,
+      "val_top3": 63.85
+    },
+    {
+      "epoch": 3,
+      "loss": 1.1781,
+      "val_top1": 49.77,
+      "val_top3": 63.38
+    },
+    {
+      "epoch": 4,
+      "loss": 1.0496,
+      "val_top1": 50.7,
+      "val_top3": 67.14
+    },
+    {
+      "epoch": 5,
+      "loss": 0.9796,
+      "val_top1": 52.11,
+      "val_top3": 69.01
+    },
+    {
+      "epoch": 6,
+      "loss": 0.9293,
+      "val_top1": 53.05,
+      "val_top3": 68.08
+    },
+    {
+      "epoch": 7,
+      "loss": 0.91,
+      "val_top1": 53.99,
+      "val_top3": 70.42
+    },
+    {
+      "epoch": 8,
+      "loss": 0.8903,
+      "val_top1": 56.34,
+      "val_top3": 71.83
+    },
+    {
+      "epoch": 9,
+      "loss": 0.8851,
+      "val_top1": 58.22,
+      "val_top3": 75.12
+    },
+    {
+      "epoch": 10,
+      "loss": 0.8695,
+      "val_top1": 57.75,
+      "val_top3": 72.77
+    },
+    {
+      "epoch": 11,
+      "loss": 0.859,
+      "val_top1": 55.87,
+      "val_top3": 72.77
+    },
+    {
+      "epoch": 12,
+      "loss": 0.8529,
+      "val_top1": 57.28,
+      "val_top3": 72.3
+    },
+    {
+      "epoch": 13,
+      "loss": 0.8462,
+      "val_top1": 56.34,
+      "val_top3": 72.3
+    },
+    {
+      "epoch": 14,
+      "loss": 0.8443,
+      "val_top1": 58.22,
+      "val_top3": 72.3
+    },
+    {
+      "epoch": 15,
+      "loss": 0.8399,
+      "val_top1": 59.15,
+      "val_top3": 73.71
+    },
+    {
+      "epoch": 16,
+      "loss": 0.8371,
+      "val_top1": 59.15,
+      "val_top3": 73.71
+    },
+    {
+      "epoch": 17,
+      "loss": 0.8355,
+      "val_top1": 58.22,
+      "val_top3": 74.65
+    },
+    {
+      "epoch": 18,
+      "loss": 0.8326,
+      "val_top1": 58.69,
+      "val_top3": 73.71
+    }
+  ]
+}

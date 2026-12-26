@@ -1,0 +1,126 @@
+[
+  {
+    "filename": "real_telma_40.png",
+    "label": "Real Strip \u2014 Telma 40",
+    "description": "Real Indian blister strip photo (Telmisartan 40mg).",
+    "source_style": "real_strip",
+    "expected_name": "Telma 40 Tablet",
+    "expected_composition": "Telmisartan (40mg)"
+  },
+  {
+    "filename": "real_glycomet_500.png",
+    "label": "Real Strip \u2014 Glycomet 500 SR",
+    "description": "Real Indian blister strip photo (Metformin 500mg SR).",
+    "source_style": "real_strip",
+    "expected_name": "Glycomet 500 SR Tablet",
+    "expected_composition": "Metformin (500mg)"
+  },
+  {
+    "filename": "real_ecosprin_75.png",
+    "label": "Real Strip \u2014 Ecosprin 75",
+    "description": "Real Indian blister strip photo (Aspirin 75mg).",
+    "source_style": "real_strip",
+    "expected_name": "Ecosprin 75 Tablet",
+    "expected_composition": "Aspirin (75mg)"
+  },
+  {
+    "filename": "real_augmentin_625.png",
+    "label": "Real Strip \u2014 Augmentin 625 Duo",
+    "description": "Real Indian blister strip photo (Amoxycillin + Clavulanate).",
+    "source_style": "real_strip",
+    "expected_name": "Augmentin 625 Duo Tablet",
+    "expected_composition": "Amoxycillin  (500mg) +  Clavulanic Acid (125mg)"
+  },
+  {
+    "filename": "real_amaryl_1.png",
+    "label": "Real Strip \u2014 Amaryl 1mg",
+    "description": "Real Indian blister strip photo (Glimepiride 1mg).",
+    "source_style": "real_strip",
+    "expected_name": "Amaryl 1mg Tablet",
+    "expected_composition": "Glimepiride (1mg)"
+  },
+  {
+    "filename": "real_pan_40.png",
+    "label": "Real Strip \u2014 PAN 40",
+    "description": "Real Indian blister strip photo (Pantoprazole 40mg).",
+    "source_style": "real_strip",
+    "expected_name": "PAN 40 Tablet",
+    "expected_composition": "Pantoprazole (40mg)"
+  },
+  {
+    "filename": "real_azithral_500.png",
+    "label": "Real Strip \u2014 Azithral 500",
+    "description": "Real Indian blister strip photo (Azithromycin 500mg).",
+    "source_style": "real_strip",
+    "expected_name": "Azithral 500 Tablet",
+    "expected_composition": "Azithromycin (500mg)"
+  },
+  {
+    "filename": "01_slide1_strip_shorthand.png",
+    "label": "Slide 1 \u2014 Printed Strip Shorthand",
+    "description": "Exact Slide 1 blister-strip example with Latin codes and metadata.",
+    "source_style": "rx",
+    "expected_lines": [
+      "Tab. Telmisartan 40mg OD AC | Tab. Metformin 500mg BD PC",
+      "Tab. Atorvastatin 10mg HS | Dispense 30 tabs | Mfg 04/26"
+    ]
+  },
+  {
+    "filename": "02_slide4_daily_rx.png",
+    "label": "Slide 4 \u2014 Full 4-Slot Senior Rx",
+    "description": "Six chronic medicines spanning Morning, Afternoon, Night, and Bedtime.",
+    "source_style": "rx",
+    "expected_lines": [
+      "Tab. Telmisartan 40mg OD AC",
+      "Tab. Pantoprazole 40mg OD AC",
+      "Tab. Metformin 500mg BD PC",
+      "Tab. Calcium D3 0-1-0 PC",
+      "Tab. Glimepiride 1mg 0-0-1 AC",
+      "Tab. Atorvastatin 10mg HS"
+    ]
+  },
+  {
+    "filename": "03_flat_blister_foil.png",
+    "label": "Flat Metallic Blister Foil",
+    "description": "Brushed silver foil simulation with glare reduction preprocessing.",
+    "source_style": "foil",
+    "expected_lines": [
+      "Tab. Ecosprin 75mg OD PC",
+      "Tab. Amlodipine 5mg OD PC",
+      "Tab. Rosuvastatin 10mg HS"
+    ]
+  },
+  {
+    "filename": "04_sos_safety_rx.png",
+    "label": "SOS Safety Isolation Rx",
+    "description": "Separates Domperidone SOS rescue tablets from daily routine medicines.",
+    "source_style": "carton",
+    "expected_lines": [
+      "Tab. Pantoprazole 40mg OD AC",
+      "Tab. Paracetamol 650mg TDS PC",
+      "Tab. Domperidone 10mg SOS"
+    ]
+  },
+  {
+    "filename": "05_low_light_glare_review.png",
+    "label": "Glare & Low-Confidence Review Gate",
+    "description": "Triggers the Human-in-the-Loop verification prompt with cropped strip view.",
+    "source_style": "glare",
+    "expected_lines": [
+      "Tab. Metf0rmin 500mg BD PC",
+      "Tab. Glimepiride 1mg OD AC",
+      "Tab. Xyzzymab 25mg BD PC"
+    ]
+  },
+  {
+    "filename": "06_outer_carton_label.png",
+    "label": "Outer Carton Label (1-0-1 Notation)",
+    "description": "Numeric dosing patterns parsed deterministically into time slots.",
+    "source_style": "carton",
+    "expected_lines": [
+      "Cap. Omeprazole 20mg 1-0-0 AC",
+      "Tab. Azithromycin 500mg 1-0-0 PC",
+      "Tab. Paracetamol 500mg 1-1-1 PC"
+    ]
+  }
+]

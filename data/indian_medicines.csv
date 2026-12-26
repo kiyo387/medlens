@@ -1,0 +1,151 @@
+drug_name,brand_aliases,category,common_strengths,default_form,typical_meal_hint
+Telmisartan,Telma|Telmikind|Tazloc,BP / Cardiac,20mg|40mg|80mg,tablet,AC
+Amlodipine,Amlogard|Stamlo|Amlokind,BP / Cardiac,2.5mg|5mg|10mg,tablet,PC
+Atenolol,Aten|Tenormin,BP / Cardiac,25mg|50mg|100mg,tablet,PC
+Metoprolol,Betaloc|Metolar|Seloken,BP / Cardiac,25mg|50mg|100mg,tablet,PC
+Losartan,Losar|Repace|Alsartan,BP / Cardiac,25mg|50mg|100mg,tablet,PC
+Ramipril,Cardace|Ramistar,BP / Cardiac,1.25mg|2.5mg|5mg|10mg,tablet,PC
+Olmesartan,Olmy|Olsar|Olmat,BP / Cardiac,10mg|20mg|40mg,tablet,PC
+Enalapril,Envas|Enam,BP / Cardiac,2.5mg|5mg|10mg,tablet,PC
+Bisoprolol,Concor|Bisoheart,BP / Cardiac,2.5mg|5mg|10mg,tablet,PC
+Nebivolol,Nebicard|Nebistar,BP / Cardiac,2.5mg|5mg|10mg,tablet,PC
+Carvedilol,Carca|Cardivas,BP / Cardiac,3.125mg|6.25mg|12.5mg|25mg,tablet,PC
+Chlorthalidone,Thaloric|Clorid,BP / Cardiac,6.25mg|12.5mg|25mg,tablet,PC
+Hydrochlorothiazide,Aquazide|Hydrazide,BP / Cardiac,12.5mg|25mg,tablet,PC
+Furosemide,Lasix|Frusenex,BP / Cardiac,20mg|40mg,tablet,PC
+Torsemide,Dytor|Tide,BP / Cardiac,5mg|10mg|20mg,tablet,PC
+Spironolactone,Aldactone,BP / Cardiac,25mg|50mg|100mg,tablet,PC
+Atorvastatin,Atorva|Lipitor|Storvas|Tonact,BP / Cardiac,10mg|20mg|40mg|80mg,tablet,PC
+Rosuvastatin,Rosuvas|Rozavel|Crestor,BP / Cardiac,5mg|10mg|20mg|40mg,tablet,PC
+Fenofibrate,Lipicard|Fenolip,BP / Cardiac,145mg|160mg|200mg,tablet,PC
+Clopidogrel,Clopilet|Plavix|Deplatt,BP / Cardiac,75mg|150mg,tablet,PC
+Aspirin,Disprin|Aspire,BP / Cardiac,75mg|150mg|325mg,tablet,PC
+Ecosprin,Ecosprin 75|Ecosprin 150,BP / Cardiac,75mg|150mg,tablet,PC
+Ticagrelor,Brilinta|Axcer,BP / Cardiac,60mg|90mg,tablet,PC
+Apixaban,Eliquis,BP / Cardiac,2.5mg|5mg,tablet,PC
+Rivaroxaban,Xarelto|Rivarox,BP / Cardiac,10mg|15mg|20mg,tablet,PC
+Isosorbide Mononitrate,Imdur|Monotrate|Ismo,BP / Cardiac,10mg|20mg|30mg|60mg,tablet,PC
+Nitroglycerin,Nitrocontin|Sorbitrate,BP / Cardiac,2.6mg|6.4mg,tablet,PC
+Nicorandil,Nikoran|Korandil,BP / Cardiac,5mg|10mg,tablet,PC
+Ivabradine,Ivabrad|Coralan,BP / Cardiac,5mg|7.5mg,tablet,PC
+Digoxin,Lanoxin|Cardioxin,BP / Cardiac,0.25mg,tablet,PC
+Amiodarone,Cordarone|Tachyra,BP / Cardiac,100mg|200mg,tablet,PC
+Prazosin,Minipress|Prazopress,BP / Cardiac,1mg|2mg|5mg,tablet,PC
+Cilnidipine,Cilacar|Cilaheart,BP / Cardiac,5mg|10mg|20mg,tablet,PC
+Sacubitril Valsartan,Vymada|Entresto,BP / Cardiac,50mg|100mg|200mg,tablet,PC
+Metformin,Glycomet|Glucophage|Obimet,Diabetes,250mg|500mg|850mg|1000mg,tablet,PC
+Glimepiride,Amaryl|Glimy|Gemer,Diabetes,0.5mg|1mg|2mg|3mg|4mg,tablet,AC
+Gliclazide,Diamicron|Reclide|Glizid,Diabetes,30mg|40mg|60mg|80mg,tablet,AC
+Glibenclamide,Daonil|Euglucon,Diabetes,2.5mg|5mg,tablet,AC
+Glipizide,Glide|Minidiab,Diabetes,5mg|10mg,tablet,AC
+Sitagliptin,Januvia|Istavel|Sitared,Diabetes,25mg|50mg|100mg,tablet,PC
+Vildagliptin,Galvus|Zomelis|Vildapride,Diabetes,50mg|100mg,tablet,PC
+Teneligliptin,Tenepure|Ziten|Tenepla,Diabetes,20mg,tablet,PC
+Linagliptin,Trajenta|Ondero,Diabetes,5mg,tablet,PC
+Saxagliptin,Onglyza,Diabetes,2.5mg|5mg,tablet,PC
+Dapagliflozin,Forxiga|Oxra|Dapa,Diabetes,5mg|10mg,tablet,PC
+Empagliflozin,Jardiance|Gardinia,Diabetes,10mg|25mg,tablet,PC
+Canagliflozin,Invokana|Sulisent,Diabetes,100mg|300mg,tablet,AC
+Pioglitazone,Pioz|Pioglar,Diabetes,7.5mg|15mg|30mg,tablet,PC
+Voglibose,Voglib|Vogs|Volix,Diabetes,0.2mg|0.3mg,tablet,AC
+Acarbose,Glucobay|Acarboz,Diabetes,25mg|50mg|100mg,tablet,AC
+Repaglinide,Eurepa|NovoNorm,Diabetes,0.5mg|1mg|2mg,tablet,AC
+Remogliflozin,Remo|Remozen,Diabetes,100mg,tablet,PC
+Insulin Glargine,Lantus|Basalog|Toujeo,Diabetes,100IU|10IU|20IU,injection,HS
+Insulin Aspart,NovoRapid|Fiasp,Diabetes,100IU|10IU,injection,AC
+Metformin Glimepiride,Glimy M|Amaryl M|Glycomet GP,Diabetes,500/1mg|500/2mg|1000/2mg,tablet,AC
+Metformin Sitagliptin,Janumet|Istamet,Diabetes,500/50mg|1000/50mg,tablet,PC
+Metformin Vildagliptin,Galvus Met|Zomelis Met,Diabetes,500/50mg|1000/50mg,tablet,PC
+Metformin Teneligliptin,Tenepla M|Ziten M,Diabetes,500/20mg|1000/20mg,tablet,PC
+Metformin Dapagliflozin,Xigduo|Oxramet,Diabetes,500/5mg|1000/10mg,tablet,PC
+Metformin Empagliflozin,Synjardy|Jardiance Met,Diabetes,500/12.5mg|1000/12.5mg,tablet,PC
+Glimepiride Pioglitazone,Glimpid PG|Pioglar G,Diabetes,1/15mg|2/15mg,tablet,AC
+Semaglutide,Rybelsus|Ozempic,Diabetes,3mg|7mg|14mg,tablet,AC
+Paracetamol,Calpol|Pacimol|T-98,Pain / Fever,500mg|650mg|1000mg,tablet,PC
+Dolo,Dolo 650|Dolo 500,Pain / Fever,500mg|650mg,tablet,PC
+Crocin,Crocin Advance|Crocin Pain Relief,Pain / Fever,500mg|650mg,tablet,PC
+Ibuprofen,Brufen|Ibugesic,Pain / Fever,200mg|400mg|600mg,tablet,PC
+Diclofenac,Voveran|Voltaren|Diclo,Pain / Fever,50mg|75mg|100mg,tablet,PC
+Aceclofenac,Hifenac|Acelo|Zerodol P,Pain / Fever,100mg|200mg,tablet,PC
+Naproxen,Naprosyn|Naprox,Pain / Fever,250mg|500mg,tablet,PC
+Etoricoxib,Nucoxia|Etoshine|Arcoxia,Pain / Fever,60mg|90mg|120mg,tablet,PC
+Piroxicam,Dolonex|Feldene,Pain / Fever,10mg|20mg,tablet,PC
+Mefenamic Acid,Meftal|Ponstan,Pain / Fever,250mg|500mg,tablet,PC
+Nimesulide,Nise|Nimulid,Pain / Fever,100mg,tablet,PC
+Tramadol,Tramazac|Contramal,Pain / Fever,50mg|100mg,tablet,PC
+Ketorolac,Ketorol|Ketorol DT,Pain / Fever,10mg,tablet,PC
+Indomethacin,Indocap|Microcid,Pain / Fever,25mg|50mg|75mg,capsule,PC
+Celecoxib,Celact|Celebrex,Pain / Fever,100mg|200mg,capsule,PC
+Combiflam,Combiflam Plus,Pain / Fever,400/325mg,tablet,PC
+Zerodol,Zerodol SP|Zerodol P,Pain / Fever,100/325mg|100mg,tablet,PC
+Ultracet,Ultracet Semi,Pain / Fever,37.5/325mg,tablet,PC
+Pregabalin,Lyrica|Pregaba|Maxgalin,Pain / Fever,50mg|75mg|150mg,capsule,HS
+Gabapentin,Gabantin|Neurontin,Pain / Fever,100mg|300mg|400mg,capsule,HS
+Thiocolchicoside,Myoril|Thiospas,Pain / Fever,4mg|8mg,capsule,PC
+Chlorzoxazone,Myospaz|Flexura,Pain / Fever,250mg|500mg,tablet,PC
+Tizanidine,Sirdalud|Tizan,Pain / Fever,2mg|4mg,tablet,HS
+Baclofen,Lioresal|Baclocare,Pain / Fever,10mg|20mg,tablet,PC
+Sumatriptan,Suminat|Imitrex,Pain / Fever,25mg|50mg|100mg,tablet,SOS
+Flunarizine,Sibelium|Flugon,Pain / Fever,5mg|10mg,tablet,HS
+Pantoprazole,Pan|Pan 40|Pantocid|Pantop,Gastric,20mg|40mg,tablet,AC
+Omeprazole,Omez|Ocid|Prilosec,Gastric,20mg|40mg,capsule,AC
+Rabeprazole,Rablet|Razo|Rabekind,Gastric,10mg|20mg,tablet,AC
+Esomeprazole,Nexpro|Sompraz|Nexium,Gastric,20mg|40mg,tablet,AC
+Lansoprazole,Lanzol|Lanpro,Gastric,15mg|30mg,capsule,AC
+Dexlansoprazole,Dexilant|Dexpure,Gastric,30mg|60mg,capsule,AC
+Famotidine,Famocid|Facid,Gastric,20mg|40mg,tablet,AC
+Ranitidine,Rantac|Aciloc|Zinetac,Gastric,150mg|300mg,tablet,AC
+Domperidone,Domstal|Motilium|Vomistop,Gastric,10mg,tablet,AC
+Ondansetron,Emeset|Ondem|Zofran,Gastric,4mg|8mg,tablet,SOS
+Metoclopramide,Perinorm|Reglan,Gastric,10mg,tablet,AC
+Itopride,Ganaton|Itoprid,Gastric,50mg|150mg,tablet,AC
+Levosulpiride,Lesuride|Levogastrol,Gastric,25mg|75mg,tablet,AC
+Sucralfate,Sucrafil|Pepsigard,Gastric,500mg|1000mg|10ml,syrup,AC
+Magaldrate,Gelusil|Digene|Mucaine,Gastric,10ml|15ml,syrup,PC
+Lactulose,Duphalac|Looz|Cremaffin,Gastric,10ml|15ml|20ml,syrup,HS
+Bisacodyl,Dulcolax|Gerbisa,Gastric,5mg|10mg,tablet,HS
+Ispaghula Husk,Sat Isabgol|Fybogel,Gastric,5g|10g,powder,HS
+Dicyclomine,Cyclopam|Spasmindon,Gastric,10mg|20mg,tablet,SOS
+Drotaverine,Drotin|No-Spa,Gastric,40mg|80mg,tablet,SOS
+Mebeverine,Mebva|Colospa,Gastric,135mg|200mg,tablet,AC
+Ursodeoxycholic Acid,Udiliv|Ursocol,Gastric,150mg|300mg|450mg,tablet,PC
+Amoxicillin,Mox|Novamox|Almox,Antibiotic,250mg|500mg,capsule,PC
+Amoxicillin Clavulanate,Moxikind CV|Clavam|Amoxyclav,Antibiotic,375mg|625mg|1000mg,tablet,PC
+Augmentin,Augmentin 625|Augmentin Duo,Antibiotic,375mg|625mg|1000mg,tablet,PC
+Azithromycin,Azithral|Azee|Zithromax,Antibiotic,250mg|500mg,tablet,PC
+Cefixime,Taxim O|Zifi|Cefspan,Antibiotic,100mg|200mg|400mg,tablet,PC
+Cefpodoxime,Cepodem|Monocef O,Antibiotic,100mg|200mg,tablet,PC
+Cefuroxime,Ceftum|Zocef|Pulmocef,Antibiotic,250mg|500mg,tablet,PC
+Cephalexin,Phexin|Sporidex,Antibiotic,250mg|500mg,capsule,PC
+Ciprofloxacin,Ciplox|Cifran|Cipro,Antibiotic,250mg|500mg|750mg,tablet,PC
+Ofloxacin,Oflox|Zanocin|Tarivid,Antibiotic,200mg|400mg,tablet,PC
+Levofloxacin,Levomac|L-Cin|Tavanic,Antibiotic,250mg|500mg|750mg,tablet,PC
+Norfloxacin,Norflox|Norflox TZ,Antibiotic,400mg,tablet,PC
+Doxycycline,Doxt|Doxy|Vibramycin,Antibiotic,100mg,capsule,PC
+Metronidazole,Flagyl|Metrogyl,Antibiotic,200mg|400mg|500mg,tablet,PC
+Ornidazole,Ornida|Dazolic,Antibiotic,500mg,tablet,PC
+Tinidazole,Tiniba|Fasigyn,Antibiotic,300mg|500mg,tablet,PC
+Clindamycin,Dalacin C|Clindac,Antibiotic,150mg|300mg,capsule,PC
+Linezolid,Linid|Lizolid,Antibiotic,600mg,tablet,PC
+Nitrofurantoin,Martifur|Niftas|Furadantin,Antibiotic,50mg|100mg,capsule,PC
+Co-Trimoxazole,Septran|Bactrim,Antibiotic,480mg|960mg,tablet,PC
+Clarithromycin,Claribid|Klacid,Antibiotic,250mg|500mg,tablet,PC
+Rifaximin,Rifagut|Rcifax,Antibiotic,200mg|400mg|550mg,tablet,PC
+Calcium D3,Cal D3|Calcimax|Cipcal,Vitamins,500mg|250IU|500/250IU,tablet,PC
+Shelcal,Shelcal 500|Shelcal HD,Vitamins,500mg|250IU,tablet,PC
+Vitamin D3,D-Rise|Uprise D3|Calcirol,Vitamins,1000IU|2000IU|60000IU,capsule,PC
+Cholecalciferol,Calcirol Sachet|Arachitol,Vitamins,60000IU,sachet,PC
+Vitamin B12,Neurobion Forte|Nurokind,Vitamins,500mcg|1500mcg,tablet,PC
+Methylcobalamin,Methycobal|Mecobalamin|Nurokind OD,Vitamins,500mcg|1500mcg,tablet,PC
+Folic Acid,Folvite|Folacin,Vitamins,5mg,tablet,PC
+Ferrous Ascorbate,Orofer XT|Autrin,Vitamins,100mg,tablet,PC
+Ferrous Sulfate,Fefol|Fersolate,Vitamins,150mg|325mg,tablet,PC
+Vitamin C,Limcee|Celin|Ascorbic Acid,Vitamins,500mg,tablet,PC
+Zinc Sulfate,Zinconia|Zincovit,Vitamins,20mg|50mg,tablet,PC
+Multivitamin,Supradyn|A to Z|Revital|Becadexamin,Vitamins,1tab,tablet,PC
+B-Complex,Becosules|PolyBion,Vitamins,1cap,capsule,PC
+Vitamin E,Evion|Tocopherol,Vitamins,200mg|400mg,capsule,PC
+Omega 3,Maxepa|Seacod|Fish Oil,Vitamins,500mg|1000mg,capsule,PC
+Coenzyme Q10,CoQ|Ubiquinol|Q10,Vitamins,100mg|200mg,capsule,PC
+Biotin,Keraboost|Biotin Forte,Vitamins,5mg|10mg,tablet,PC
+Magnesium Glycinate,Mag glycinate|Magsafe,Vitamins,200mg|400mg,tablet,HS

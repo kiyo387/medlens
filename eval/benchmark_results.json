@@ -1,0 +1,638 @@
+{
+  "n_images": 24,
+  "engine": "easyocr",
+  "elapsed_seconds": 15.36,
+  "cer_raw_pct": 1.95,
+  "cer_fixed_pct": 0.7,
+  "wer_raw_pct": 16.67,
+  "wer_fixed_pct": 3.03,
+  "field_scores": {
+    "drug": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0
+    },
+    "strength": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0
+    },
+    "freq": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0
+    },
+    "meal": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0
+    }
+  },
+  "targets": {
+    "cer_pct": 4.0,
+    "wer_pct": 7.0,
+    "field_f1_pct": 92.0
+  },
+  "source_mix": {
+    "Printed clinic Rx": 10,
+    "Flat medicine strip": 7,
+    "Outer carton / label": 4,
+    "Varied lighting shot": 3
+  },
+  "per_image": [
+    {
+      "filename": "bench_01_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab . Telmisartan 40mg OD Ac",
+      "parsed": [
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 77.1,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_02_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab . Metformin 500mg BD PC",
+      "parsed": [
+        {
+          "drug": "Metformin",
+          "strength": "500 mg",
+          "freq": "BD",
+          "meal": "PC",
+          "confidence": 64.2,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Metformin",
+          "strength": "500 mg",
+          "freq": "BD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_03_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab. Atorvastatin 10mg HS",
+      "parsed": [
+        {
+          "drug": "Atorvastatin",
+          "strength": "10 mg",
+          "freq": "HS",
+          "meal": "",
+          "confidence": 71.5,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Atorvastatin",
+          "strength": "10 mg",
+          "freq": "HS",
+          "meal": ""
+        }
+      ]
+    },
+    {
+      "filename": "bench_04_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab. Pantoprazole 40mg OD Ac | Tab. Glimepiride 1mg OD AC",
+      "parsed": [
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 54.6,
+          "status": "blocked"
+        },
+        {
+          "drug": "Glimepiride",
+          "strength": "1 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 78.6,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC"
+        },
+        {
+          "drug": "Glimepiride",
+          "strength": "1 mg",
+          "freq": "OD",
+          "meal": "AC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_05_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab . Amlodipine Smg O Pc | Tab. Ecosprin 75mg OD PC",
+      "parsed": [
+        {
+          "drug": "Amlodipine",
+          "strength": "5 mg",
+          "freq": "",
+          "meal": "PC",
+          "confidence": 73.5,
+          "status": "review"
+        },
+        {
+          "drug": "Ecosprin",
+          "strength": "75 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 93.0,
+          "status": "verified"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Amlodipine",
+          "strength": "5 mg",
+          "freq": "OD",
+          "meal": "PC"
+        },
+        {
+          "drug": "Ecosprin",
+          "strength": "75 mg",
+          "freq": "OD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_06_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab . Paracetamol 650mg TDS PC",
+      "parsed": [
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "freq": "TDS",
+          "meal": "PC",
+          "confidence": 58.1,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "freq": "TDS",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_07_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab . Domperidone 10mg SOS",
+      "parsed": [
+        {
+          "drug": "Domperidone",
+          "strength": "10 mg",
+          "freq": "SOS",
+          "meal": "",
+          "confidence": 81.5,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Domperidone",
+          "strength": "10 mg",
+          "freq": "SOS",
+          "meal": ""
+        }
+      ]
+    },
+    {
+      "filename": "bench_08_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab . Losartan 50mg OD PC | Tab . Rosuvastatin 20mg HS",
+      "parsed": [
+        {
+          "drug": "Losartan",
+          "strength": "50 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 62.9,
+          "status": "blocked"
+        },
+        {
+          "drug": "Rosuvastatin",
+          "strength": "20 mg",
+          "freq": "HS",
+          "meal": "",
+          "confidence": 82.0,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Losartan",
+          "strength": "50 mg",
+          "freq": "OD",
+          "meal": "PC"
+        },
+        {
+          "drug": "Rosuvastatin",
+          "strength": "20 mg",
+          "freq": "HS",
+          "meal": ""
+        }
+      ]
+    },
+    {
+      "filename": "bench_09_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Cap. Omeprazole 20mg OD Ac",
+      "parsed": [
+        {
+          "drug": "Omeprazole",
+          "strength": "20 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 90.6,
+          "status": "verified"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Omeprazole",
+          "strength": "20 mg",
+          "freq": "OD",
+          "meal": "AC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_10_rx.png",
+      "source_type": "rx",
+      "ocr_text": "Tab . Clopidogrel 75mg OD PC",
+      "parsed": [
+        {
+          "drug": "Clopidogrel",
+          "strength": "75 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 84.6,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Clopidogrel",
+          "strength": "75 mg",
+          "freq": "OD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_11_foil.png",
+      "source_type": "foil",
+      "ocr_text": "Tab. Telmisartan 40mg OD AC",
+      "parsed": [
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 68.9,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_12_foil.png",
+      "source_type": "foil",
+      "ocr_text": "Tab. Metformin 500mg BD PC",
+      "parsed": [
+        {
+          "drug": "Metformin",
+          "strength": "500 mg",
+          "freq": "BD",
+          "meal": "PC",
+          "confidence": 87.7,
+          "status": "verified"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Metformin",
+          "strength": "500 mg",
+          "freq": "BD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_13_foil.png",
+      "source_type": "foil",
+      "ocr_text": "Tab. Atenolol 50mg OD PC",
+      "parsed": [
+        {
+          "drug": "Atenolol",
+          "strength": "50 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 78.2,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Atenolol",
+          "strength": "50 mg",
+          "freq": "OD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_14_foil.png",
+      "source_type": "foil",
+      "ocr_text": "Tab. Ramipril Smg OD PC",
+      "parsed": [
+        {
+          "drug": "Ramipril",
+          "strength": "5 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 70.0,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Ramipril",
+          "strength": "5 mg",
+          "freq": "OD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_15_foil.png",
+      "source_type": "foil",
+      "ocr_text": "Tab. Gliclazide 60mg OD AC",
+      "parsed": [
+        {
+          "drug": "Gliclazide",
+          "strength": "60 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 59.0,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Gliclazide",
+          "strength": "60 mg",
+          "freq": "OD",
+          "meal": "AC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_16_foil.png",
+      "source_type": "foil",
+      "ocr_text": "Tab. Sitagliptin 100mg OD PC",
+      "parsed": [
+        {
+          "drug": "Sitagliptin",
+          "strength": "100 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 48.1,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Sitagliptin",
+          "strength": "100 mg",
+          "freq": "OD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_17_foil.png",
+      "source_type": "foil",
+      "ocr_text": "Tab. Rabeprazole 20mg OD AC",
+      "parsed": [
+        {
+          "drug": "Rabeprazole",
+          "strength": "20 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 63.2,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Rabeprazole",
+          "strength": "20 mg",
+          "freq": "OD",
+          "meal": "AC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_18_carton.png",
+      "source_type": "carton",
+      "ocr_text": "Tab. Azithromycin 500mg 1-0-0 PC",
+      "parsed": [
+        {
+          "drug": "Azithromycin",
+          "strength": "500 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 66.1,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Azithromycin",
+          "strength": "500 mg",
+          "freq": "OD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_19_carton.png",
+      "source_type": "carton",
+      "ocr_text": "Tab. Cefixime 20Omg 1-0-1 PC",
+      "parsed": [
+        {
+          "drug": "Cefixime",
+          "strength": "200 mg",
+          "freq": "BD",
+          "meal": "PC",
+          "confidence": 37.6,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Cefixime",
+          "strength": "200 mg",
+          "freq": "BD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_20_carton.png",
+      "source_type": "carton",
+      "ocr_text": "Cap. Amoxicillin 500mg 1-1-1 PC",
+      "parsed": [
+        {
+          "drug": "Amoxicillin",
+          "strength": "500 mg",
+          "freq": "TDS",
+          "meal": "PC",
+          "confidence": 62.9,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Amoxicillin",
+          "strength": "500 mg",
+          "freq": "TDS",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_21_carton.png",
+      "source_type": "carton",
+      "ocr_text": "Tab. Vitamin C 50Omg OD PC",
+      "parsed": [
+        {
+          "drug": "Vitamin C",
+          "strength": "500 mg",
+          "freq": "OD",
+          "meal": "PC",
+          "confidence": 48.9,
+          "status": "blocked"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Vitamin C",
+          "strength": "500 mg",
+          "freq": "OD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_22_glare.png",
+      "source_type": "glare",
+      "ocr_text": "Tab. MetfOrmin 500mg BD PC",
+      "parsed": [
+        {
+          "drug": "Metformin",
+          "strength": "500 mg",
+          "freq": "BD",
+          "meal": "PC",
+          "confidence": 71.2,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Metformin",
+          "strength": "500 mg",
+          "freq": "BD",
+          "meal": "PC"
+        }
+      ]
+    },
+    {
+      "filename": "bench_23_glare.png",
+      "source_type": "glare",
+      "ocr_text": "Tab. AtOrvastatin 1Omg HS",
+      "parsed": [
+        {
+          "drug": "Atorvastatin",
+          "strength": "10 mg",
+          "freq": "HS",
+          "meal": "",
+          "confidence": 89.1,
+          "status": "verified"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Atorvastatin",
+          "strength": "10 mg",
+          "freq": "HS",
+          "meal": ""
+        }
+      ]
+    },
+    {
+      "filename": "bench_24_glare.png",
+      "source_type": "glare",
+      "ocr_text": "Tab. Pantoprazole 40mg OD AC",
+      "parsed": [
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC",
+          "confidence": 67.6,
+          "status": "review"
+        }
+      ],
+      "expected": [
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "freq": "OD",
+          "meal": "AC"
+        }
+      ]
+    }
+  ]
+}

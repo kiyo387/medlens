@@ -1,0 +1,153 @@
+{
+  "frequencies": {
+    "OD": {
+      "label": "Once daily (OD)",
+      "pattern": "1-0-0",
+      "times_per_day": 1,
+      "slots": ["Morning"],
+      "aliases": ["OD", "O.D.", "QD", "ONCE DAILY", "ONCE A DAY", "1-0-0", "1/0/0", "1-O-O", "1-0-O", "1-O-0"]
+    },
+    "BD": {
+      "label": "Twice daily (BD)",
+      "pattern": "1-0-1",
+      "times_per_day": 2,
+      "slots": ["Morning", "Night"],
+      "aliases": ["BD", "B.D.", "BID", "B.I.D.", "TWICE DAILY", "TWICE A DAY", "1-0-1", "1/0/1", "1-O-1", "Q12H"]
+    },
+    "TDS": {
+      "label": "Three times daily (TDS)",
+      "pattern": "1-1-1",
+      "times_per_day": 3,
+      "slots": ["Morning", "Afternoon", "Night"],
+      "aliases": ["TDS", "T.D.S.", "TID", "T.I.D.", "THRICE DAILY", "THREE TIMES DAILY", "1-1-1", "1/1/1", "Q8H"]
+    },
+    "QID": {
+      "label": "Four times daily (QID)",
+      "pattern": "1-1-1-1",
+      "times_per_day": 4,
+      "slots": ["Morning", "Afternoon", "Night", "Bedtime"],
+      "aliases": ["QID", "Q.I.D.", "Q6H", "FOUR TIMES DAILY", "1-1-1-1", "1/1/1/1"]
+    },
+    "HS": {
+      "label": "At bedtime (HS)",
+      "pattern": "0-0-0-1",
+      "times_per_day": 1,
+      "slots": ["Bedtime"],
+      "aliases": ["HS", "H.S.", "QHS", "NOCTE", "BEDTIME", "AT BEDTIME", "AT NIGHT BEFORE SLEEP", "BEFORE SLEEP", "0-0-0-1"]
+    },
+    "SOS": {
+      "label": "Only when needed (SOS)",
+      "pattern": "PRN",
+      "times_per_day": 0,
+      "slots": ["SOS"],
+      "aliases": ["SOS", "S.O.S.", "PRN", "P.R.N.", "ONLY WHEN NEEDED", "AS NEEDED", "WHEN REQUIRED", "IF REQUIRED"]
+    }
+  },
+  "numeric_patterns": {
+    "1-0-0": {"code": "OD", "label": "Once daily (Morning)", "slots": ["Morning"]},
+    "0-1-0": {"code": "0-1-0", "label": "Once daily (Afternoon)", "slots": ["Afternoon"]},
+    "0-0-1": {"code": "0-0-1", "label": "Once daily (Night)", "slots": ["Night"]},
+    "1-1-0": {"code": "1-1-0", "label": "Twice daily (Morning & Afternoon)", "slots": ["Morning", "Afternoon"]},
+    "1-0-1": {"code": "BD", "label": "Twice daily (BD)", "slots": ["Morning", "Night"]},
+    "0-1-1": {"code": "0-1-1", "label": "Twice daily (Afternoon & Night)", "slots": ["Afternoon", "Night"]},
+    "1-1-1": {"code": "TDS", "label": "Three times daily (TDS)", "slots": ["Morning", "Afternoon", "Night"]},
+    "1-0-0-1": {"code": "1-0-0-1", "label": "Twice daily (Morning & Bedtime)", "slots": ["Morning", "Bedtime"]},
+    "0-0-0-1": {"code": "HS", "label": "At bedtime (HS)", "slots": ["Bedtime"]},
+    "1-1-1-1": {"code": "QID", "label": "Four times daily (QID)", "slots": ["Morning", "Afternoon", "Night", "Bedtime"]}
+  },
+  "meals": {
+    "AC": {
+      "label": "Before meals (AC)",
+      "short": "Before meals",
+      "aliases": ["AC", "A.C.", "BEFORE MEALS", "BEFORE MEAL", "BEFORE FOOD", "EMPTY STOMACH", "BF", "BEFORE BREAKFAST"]
+    },
+    "PC": {
+      "label": "After meals (PC)",
+      "short": "After meals",
+      "aliases": ["PC", "P.C.", "AFTER MEALS", "AFTER MEAL", "AFTER FOOD", "WITH FOOD", "WITH MEALS", "AF", "AFTER BREAKFAST", "AFTER LUNCH", "AFTER DINNER"]
+    }
+  },
+  "slots": {
+    "Morning": {
+      "time": "7:30 am",
+      "dot_color": "#C2590A",
+      "label_en": "Morning",
+      "label_hi": "सुबह",
+      "label_mr": "सकाळी",
+      "meal_AC": "Before breakfast",
+      "meal_PC": "After breakfast",
+      "meal_default": "With morning routine",
+      "meal_AC_hi": "नाश्ते से पहले",
+      "meal_PC_hi": "नाश्ते के बाद",
+      "meal_default_hi": "सुबह के समय",
+      "meal_AC_mr": "नाश्त्याआधी",
+      "meal_PC_mr": "नाश्त्यानंतर",
+      "meal_default_mr": "सकाळी"
+    },
+    "Afternoon": {
+      "time": "1:30 pm",
+      "dot_color": "#0F6E65",
+      "label_en": "Afternoon",
+      "label_hi": "दोपहर",
+      "label_mr": "दुपारी",
+      "meal_AC": "Before lunch",
+      "meal_PC": "After lunch",
+      "meal_default": "Midday",
+      "meal_AC_hi": "दोपहर के खाने से पहले",
+      "meal_PC_hi": "दोपहर के खाने के बाद",
+      "meal_default_hi": "दोपहर के समय",
+      "meal_AC_mr": "दुपारच्या जेवणाआधी",
+      "meal_PC_mr": "दुपारच्या जेवणानंतर",
+      "meal_default_mr": "दुपारी"
+    },
+    "Night": {
+      "time": "8:30 pm",
+      "dot_color": "#0F6E65",
+      "label_en": "Night",
+      "label_hi": "रात",
+      "label_mr": "रात्री",
+      "meal_AC": "Before dinner",
+      "meal_PC": "After dinner",
+      "meal_default": "Around dinner",
+      "meal_AC_hi": "रात के खाने से पहले",
+      "meal_PC_hi": "रात के खाने के बाद",
+      "meal_default_hi": "रात के खाने के समय",
+      "meal_AC_mr": "रात्रीच्या जेवणाआधी",
+      "meal_PC_mr": "रात्रीच्या जेवणानंतर",
+      "meal_default_mr": "रात्री जेवणाच्या वेळी"
+    },
+    "Bedtime": {
+      "time": "10:00 pm",
+      "dot_color": "#1E2226",
+      "label_en": "Bedtime",
+      "label_hi": "सोने से पहले",
+      "label_mr": "झोपताना",
+      "meal_AC": "Empty stomach · before sleep",
+      "meal_PC": "At bedtime (HS)",
+      "meal_default": "Before sleep",
+      "meal_AC_hi": "सोने से पहले खाली पेट",
+      "meal_PC_hi": "सोने से पहले",
+      "meal_default_hi": "सोने से पहले",
+      "meal_AC_mr": "झोपताना, रिकाम्या पोटी",
+      "meal_PC_mr": "झोपताना",
+      "meal_default_mr": "झोपताना"
+    },
+    "SOS": {
+      "time": "Only when needed",
+      "dot_color": "#B8530E",
+      "label_en": "SOS — Only When Needed",
+      "label_hi": "जरूरत पड़ने पर (SOS)",
+      "label_mr": "गरज असेल तेव्हा (SOS)",
+      "safety_note": "Take ONLY when symptoms occur — NOT every day.",
+      "meal_AC": "Before food · only when needed",
+      "meal_PC": "After food · only when needed",
+      "meal_default": "Only when symptoms occur",
+      "meal_AC_hi": "केवल जरूरत पड़ने पर, खाने से पहले (रोज़ न लें)",
+      "meal_PC_hi": "केवल जरूरत पड़ने पर, खाने के बाद (रोज़ न लें)",
+      "meal_default_hi": "केवल जरूरत पड़ने पर लें (रोज़ न लें)",
+      "meal_AC_mr": "फक्त गरज असेल तेव्हाच, जेवणाआधी (रोज घेऊ नका)",
+      "meal_PC_mr": "फक्त गरज असेल तेव्हाच, जेवणानंतर (रोज घेऊ नका)",
+      "meal_default_mr": "फक्त गरज असेल तेव्हाच घ्या (रोज घेऊ नका)"
+    }
+  }
+}
