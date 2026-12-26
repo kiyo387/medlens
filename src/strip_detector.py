@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from functools import lru_cache
+import json
 from pathlib import Path
 import re
 import sqlite3
@@ -20,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "medicines_india.db"
 HF_CATALOG_PATH = ROOT / "data" / "indian_medicines_catalog.csv"
 MODEL_PATH = ROOT / "models" / "strip_classifier.pt"
+MODEL_META_PATH = ROOT / "models" / "strip_classifier_meta.json"
 
 _BOILERPLATE_RE = re.compile(
     r"(?:schedule\s*h|prescription\s*drug|registered\s*medical|practitioner|not\s*to\s*be\s*sold|"
@@ -193,16 +195,17 @@ def search_medicine_suggestions(query: str, limit: int = 5) -> list[dict[str, st
 
 @lru_cache(maxsize=1)
 def _load_visual_model():
-    """Load the fine-tuned EfficientNet-B0 checkpoint once (cached)."""
-    if not MODEL_PATH.exists():
+    """Load the fine-tuned EfficientNet-B0 checkpoint once (cached, weights_only=True)."""
+    if not MODEL_PATH.exists() or not MODEL_META_PATH.exists():
         return None
     import torch
     import torch.nn as nn
     from torchvision import models, transforms
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    ckpt = torch.load(MODEL_PATH, map_location=device, weights_only=False)
-    classes: list[str] = ckpt["classes"]
+    meta = json.loads(MODEL_META_PATH.read_text(encoding="utf-8"))
+    state_dict = torch.load(MODEL_PATH, map_location=device, weights_only=True)
+    classes: list[str] = meta["classes"]
     model = models.efficientnet_b0(weights=None)
     last_layer = model.classifier[1]
     assert isinstance(last_layer, nn.Linear)
@@ -211,7 +214,7 @@ def _load_visual_model():
         nn.Dropout(p=0.35, inplace=True),
         nn.Linear(in_feats, len(classes)),
     )
-    model.load_state_dict(ckpt["state_dict"])
+    model.load_state_dict(state_dict)
     model.eval().to(device)
     tf = transforms.Compose([
         transforms.Resize(256),
@@ -219,7 +222,7 @@ def _load_visual_model():
         transforms.ToTensor(),
         transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
     ])
-    return model, tf, classes, ckpt.get("class_meta", {}), device
+    return model, tf, classes, meta.get("class_meta", {}), device
 
 
 def predict_strip_visual(image_rgb: np.ndarray, top_k: int = 3) -> list[dict[str, Any]]:

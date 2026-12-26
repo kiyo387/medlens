@@ -1,0 +1,1010 @@
+{
+  "model_name": "efficientnet_b0",
+  "classes": [
+    "AMARYL",
+    "AMAZEO",
+    "AMLODAC",
+    "AMLOPRES",
+    "AMNURITE",
+    "ARIP",
+    "ARVAST",
+    "ATORLIP",
+    "ATORSAVE",
+    "ATORVA",
+    "AZEE",
+    "AZTOR",
+    "AZULIX",
+    "BETACAP",
+    "ECOSPRIN",
+    "EMBETA",
+    "ENCORATE",
+    "ERITEL",
+    "EXERMET",
+    "GABAPIN",
+    "GABAWIN",
+    "GEMER",
+    "GEMINOR",
+    "GENERICART",
+    "GEPRIDE",
+    "GESTOFIT",
+    "GLIMISAVE",
+    "GLIMY",
+    "GLUCONORM",
+    "GLUCONORM-G",
+    "GLYCINORM",
+    "GLYCIPHAGE",
+    "GLYCOMET",
+    "GLYCOMET-GP",
+    "INDITEL",
+    "LAMEZ",
+    "LAMITOR",
+    "LEVERA",
+    "LIOFEN",
+    "MACSART",
+    "MAXGALIN",
+    "MET",
+    "METOLAR",
+    "MONIT",
+    "MONTAIR",
+    "MONTEK",
+    "NEXOVAS",
+    "NEXPRO",
+    "NICARDIA",
+    "NOVAMOX",
+    "NOVASTAT",
+    "NUCOXIA",
+    "OLEANZ",
+    "OLEPTAL",
+    "OLKEM",
+    "OLMARK",
+    "OLMAT",
+    "OLMESAR",
+    "OLMETRACK",
+    "OLMEZEST",
+    "OLMIN",
+    "OXETOL",
+    "PANTOCID",
+    "PANTOP",
+    "PRAMIPEX",
+    "PRAMIROL",
+    "PREGABID",
+    "PREGALIN",
+    "PROLOMET",
+    "QUTAN",
+    "QUTIPIN",
+    "RISDONE",
+    "ROMILAST",
+    "ROPARK",
+    "ROSUMAC",
+    "ROSUVAS",
+    "ROZAVEL",
+    "ROZUCOR",
+    "SARTEL",
+    "SIZODON",
+    "SOLTUS",
+    "SULPITAC",
+    "SUSTEN",
+    "TELISTA",
+    "TELMA",
+    "TELMED",
+    "TELMIJUB",
+    "TELMIKAA",
+    "TELMIKIND",
+    "TELPRES",
+    "TELSAR",
+    "TELVAS",
+    "THYRONORM",
+    "TONACT",
+    "TORLEVA",
+    "XARELTO",
+    "ZENOXA",
+    "ZERODOL",
+    "ZIFI",
+    "ZORYL"
+  ],
+  "class_meta": {
+    "TELMA": {
+      "brand_family": "TELMA",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (20mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure) Prevention of heart attack and strokeTreatment of Heart failure",
+      "sample_side_effects": "Upper respiratory tract infection Sinus infection Back pain Diarrhea",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "ECOSPRIN": {
+      "brand_family": "ECOSPRIN",
+      "canonical_salt": "Atorvastatin",
+      "sample_composition": "Atorvastatin (20mg) + Aspirin (75mg)",
+      "sample_uses": "Treatment of Prevention of heart attack and stroke",
+      "sample_side_effects": "Abdominal pain Constipation Flatulence Increased liver enzymes Hepatitis viral infection of liver Reye s syndrome like symptoms",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "ATORVA": {
+      "brand_family": "ATORVA",
+      "canonical_salt": "Aspirin",
+      "sample_composition": "Aspirin (75mg) + Atorvastatin (20mg) + Clopidogrel (75mg)",
+      "sample_uses": "Prevention of Heart attack",
+      "sample_side_effects": "Increased bleeding tendency Abdominal pain Indigestion Bruise Nosebleeds Gastrointestinal bleeding Diarrhea",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "AMARYL": {
+      "brand_family": "AMARYL",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg) + Metformin (1000mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Diarrhea Flatulence",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "GLYCOMET": {
+      "brand_family": "GLYCOMET",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (1mg) + Metformin (1000mg) + Voglibose (0.2mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Nausea Diarrhea Abdominal pain Hypoglycemia low blood glucose level",
+      "n_train": 9,
+      "n_val": 3
+    },
+    "GLYCOMET-GP": {
+      "brand_family": "GLYCOMET-GP",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (1mg) + Metformin (1000mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Diarrhea Flatulence",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "ROSUVAS": {
+      "brand_family": "ROSUVAS",
+      "canonical_salt": "Fenofibrate",
+      "sample_composition": "Fenofibrate (160mg) + Rosuvastatin (20mg)",
+      "sample_uses": "Treatment of High cholesterolPrevention of Heart attack",
+      "sample_side_effects": "Headache Muscle pain Constipation Abnormal liver function tests Joint pain Elevated creatine kinase Diabetes",
+      "n_train": 8,
+      "n_val": 3
+    },
+    "METOLAR": {
+      "brand_family": "METOLAR",
+      "canonical_salt": "Metoprolol Tartrate",
+      "sample_composition": "Metoprolol Tartrate (100mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)Treatment of Angina (heart-related chest pain)Treatment of ArrhythmiaPrevention of Heart attackPrevention of Migraine",
+      "sample_side_effects": "Orthostatic hypotension sudden lowering of blood pressure on standing Slow heart rate Headache Dizziness Tiredness Stomach pain Nausea Breathlessness",
+      "n_train": 8,
+      "n_val": 3
+    },
+    "THYRONORM": {
+      "brand_family": "THYRONORM",
+      "canonical_salt": "Thyroxine",
+      "sample_composition": "Thyroxine (125mcg)",
+      "sample_uses": "Treatment of Hypothyroidism",
+      "sample_side_effects": "Palpitations Vomiting Anxiety Diarrhea Weight loss Nervousness Increased appetite Tremors",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "ZERODOL": {
+      "brand_family": "ZERODOL",
+      "canonical_salt": "Aceclofenac",
+      "sample_composition": "Aceclofenac (100mg) + Thiocolchicoside (4mg)",
+      "sample_uses": "Treatment of Pain due to muscle spasm",
+      "sample_side_effects": "Nausea Vomiting Heartburn Stomach pain epigastric pain Loss of appetite Diarrhea",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "PANTOCID": {
+      "brand_family": "PANTOCID",
+      "canonical_salt": "Domperidone",
+      "sample_composition": "Domperidone (10mg) + Pantoprazole (20mg)",
+      "sample_uses": "Treatment of Gastroesophageal reflux disease (Acid reflux)Treatment of Peptic ulcer disease",
+      "sample_side_effects": "Diarrhea Stomach pain Flatulence Dryness in mouth Dizziness Headache",
+      "n_train": 3,
+      "n_val": 2
+    },
+    "PANTOP": {
+      "brand_family": "PANTOP",
+      "canonical_salt": "Levosulpiride",
+      "sample_composition": "Levosulpiride (75mg) + Pantoprazole (40mg)",
+      "sample_uses": "Treatment of Gastroesophageal reflux disease (Acid reflux)",
+      "sample_side_effects": "Stomach pain Vomiting Diarrhea Headache Nausea Flatulence Dizziness",
+      "n_train": 3,
+      "n_val": 1
+    },
+    "MONTAIR": {
+      "brand_family": "MONTAIR",
+      "canonical_salt": "Bambuterol",
+      "sample_composition": "Bambuterol (10mg) + Montelukast (10mg)",
+      "sample_uses": "Treatment of Asthma",
+      "sample_side_effects": "Diarrhea Upper respiratory tract infection Fever Headache Pharyngitis Cough Abdominal pain Otitis media infection of ear Influenza Runny nose Sinus inflammation Tremors Nervousness",
+      "n_train": 3,
+      "n_val": 2
+    },
+    "NEXPRO": {
+      "brand_family": "NEXPRO",
+      "canonical_salt": "Levosulpiride",
+      "sample_composition": "Levosulpiride (75mg) + Esomeprazole (40mg)",
+      "sample_uses": "Treatment of Gastroesophageal reflux disease (Acid reflux)Treatment of Peptic ulcer disease",
+      "sample_side_effects": "Nausea Vomiting Diarrhea Constipation Upset stomach Stomach pain Headache Flatulence Sleepiness",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "OLMEZEST": {
+      "brand_family": "OLMEZEST",
+      "canonical_salt": "Olmesartan Medoxomil",
+      "sample_composition": "Olmesartan Medoxomil (20mg)",
+      "sample_uses": "Hypertension (high blood pressure) Heart failure Prevention of heart attack and stroke",
+      "sample_side_effects": "Cough Diarrhea Dizziness Flu like symptoms Headache Indigestion Nausea Runny nose Sore throat Stomach pain Blood in urine Chest pain",
+      "n_train": 8,
+      "n_val": 3
+    },
+    "OLKEM": {
+      "brand_family": "OLKEM",
+      "canonical_salt": "Hydrochlorothiazide",
+      "sample_composition": "Hydrochlorothiazide (12.5mg) + Olmesartan Medoxomil (20mg)",
+      "sample_uses": "Hypertension (high blood pressure)",
+      "sample_side_effects": "Dizziness Weakness Headache Tiredness Edema swelling Chest pain",
+      "n_train": 8,
+      "n_val": 3
+    },
+    "OLMIN": {
+      "brand_family": "OLMIN",
+      "canonical_salt": "Olmesartan Medoxomil",
+      "sample_composition": "Olmesartan Medoxomil (20mg)",
+      "sample_uses": "Hypertension (high blood pressure) Heart failure Prevention of heart attack and stroke",
+      "sample_side_effects": "Cough Diarrhea Dizziness Flu like symptoms Headache Indigestion Nausea Runny nose Sore throat Stomach pain Blood in urine Chest pain",
+      "n_train": 8,
+      "n_val": 3
+    },
+    "OLMAT": {
+      "brand_family": "OLMAT",
+      "canonical_salt": "Olmesartan Medoxomil",
+      "sample_composition": "Olmesartan Medoxomil (20mg) + Amlodipine (5mg) + Hydrochlorothiazide (12.5mg)",
+      "sample_uses": "Hypertension (high blood pressure)",
+      "sample_side_effects": "Headache Dizziness Nausea Upper respiratory tract infection Fatigue Urinary tract infection Diarrhea Joint swelling Peripheral edema Nasopharyngitis inflammation of the throat and nasal passages Muscl",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "PREGALIN": {
+      "brand_family": "PREGALIN",
+      "canonical_salt": "Methylcobalamin",
+      "sample_composition": "Methylcobalamin (1500mcg) + Pregabalin (75mg)",
+      "sample_uses": "Treatment of Neuropathic pain",
+      "sample_side_effects": "Dizziness Sleepiness Tiredness Uncoordinated body movements",
+      "n_train": 9,
+      "n_val": 3
+    },
+    "PREGABID": {
+      "brand_family": "PREGABID",
+      "canonical_salt": "Methylcobalamin",
+      "sample_composition": "Methylcobalamin (750mcg) + Pregabalin (150mg)",
+      "sample_uses": "Treatment of Neuropathic pain",
+      "sample_side_effects": "Dizziness Sleepiness Tiredness Uncoordinated body movements",
+      "n_train": 9,
+      "n_val": 3
+    },
+    "MAXGALIN": {
+      "brand_family": "MAXGALIN",
+      "canonical_salt": "Pregabalin",
+      "sample_composition": "Pregabalin (75mg) + Nortriptyline (10mg)",
+      "sample_uses": "Treatment of Neuropathic pain",
+      "sample_side_effects": "Constipation Difficulty in urination Weight gain Sleepiness Dizziness Tiredness Blurred vision Dryness in mouth Increased heart rate Orthostatic hypotension sudden lowering of blood pressure on standi",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "NUCOXIA": {
+      "brand_family": "NUCOXIA",
+      "canonical_salt": "Etoricoxib",
+      "sample_composition": "Etoricoxib (60mg)",
+      "sample_uses": "Pain relief",
+      "sample_side_effects": "Stomach pain Diarrhea",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "GLIMISAVE": {
+      "brand_family": "GLIMISAVE",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg) + Metformin (500mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Diarrhea Flatulence",
+      "n_train": 14,
+      "n_val": 4
+    },
+    "GLUCONORM": {
+      "brand_family": "GLUCONORM",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg) + Metformin (500mg) + Vitamin D3 (400IU)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Nausea Taste change Diarrhea Stomach pain Headache Hypoglycemia low blood glucose level Respiratory tract infection",
+      "n_train": 8,
+      "n_val": 3
+    },
+    "ZORYL": {
+      "brand_family": "ZORYL",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (3mg) + Metformin (1000mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Diarrhea Flatulence",
+      "n_train": 9,
+      "n_val": 3
+    },
+    "AZULIX": {
+      "brand_family": "AZULIX",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Dizziness Weakness",
+      "n_train": 11,
+      "n_val": 4
+    },
+    "ATORSAVE": {
+      "brand_family": "ATORSAVE",
+      "canonical_salt": "Atorvastatin",
+      "sample_composition": "Atorvastatin (10mg) + Vitamin D3 (1000IU)",
+      "sample_uses": "High cholesterol",
+      "sample_side_effects": "Nausea Stomach pain Constipation Muscle pain Weakness Dizziness Headache Increased glucose level in blood",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "ATORLIP": {
+      "brand_family": "ATORLIP",
+      "canonical_salt": "Atorvastatin",
+      "sample_composition": "Atorvastatin (40mg)",
+      "sample_uses": "High cholesterolPrevention of Heart attack",
+      "sample_side_effects": "Dyspepsia Abdominal pain Indigestion Diarrhea Joint pain Nasopharyngitis inflammation of the throat and nasal passages Nausea Pain in extremities Urinary tract infection Abnormal liver function tests",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "ROZAVEL": {
+      "brand_family": "ROZAVEL",
+      "canonical_salt": "Rosuvastatin",
+      "sample_composition": "Rosuvastatin (10mg) + Aspirin (150mg)",
+      "sample_uses": "Treatment of Prevention of heart attack and stroke",
+      "sample_side_effects": "Nausea Headache Constipation Muscle pain Weakness",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "ROZUCOR": {
+      "brand_family": "ROZUCOR",
+      "canonical_salt": "Rosuvastatin",
+      "sample_composition": "Rosuvastatin (20mg) + Aspirin (75mg)",
+      "sample_uses": "Treatment of Prevention of heart attack and stroke",
+      "sample_side_effects": "Nausea Headache Constipation Muscle pain Weakness",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "ERITEL": {
+      "brand_family": "ERITEL",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Metoprolol Succinate (50mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Headache Weakness Dizziness Cold extremities Slow heart rate Increased potassium level in blood Numbness of extremity Decreased blood pressure",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "INDITEL": {
+      "brand_family": "INDITEL",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Amlodipine (5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Sleepiness Ankle swelling Headache Flushing sense of warmth in the face ears neck and trunk Dizziness Tiredness Palpitations Upset stomach Increased potassium level in blood",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "MACSART": {
+      "brand_family": "MACSART",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Chlorthalidone (12.5mg)",
+      "sample_uses": "Hypertension (high blood pressure)",
+      "sample_side_effects": "Dizziness Back pain Sinus infection Diarrhea Skin ulcer",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "TELSAR": {
+      "brand_family": "TELSAR",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Hydrochlorothiazide (12.5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Fatigue Dizziness Nausea Diarrhea Sinus inflammation Flu like symptoms Upper respiratory tract infection",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "TELMED": {
+      "brand_family": "TELMED",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Amlodipine (5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Sleepiness Ankle swelling Headache Flushing sense of warmth in the face ears neck and trunk Dizziness Tiredness Palpitations Upset stomach Increased potassium level in blood",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "TELMIKAA": {
+      "brand_family": "TELMIKAA",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Hydrochlorothiazide (12.5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Fatigue Dizziness Nausea Diarrhea Sinus inflammation Flu like symptoms Upper respiratory tract infection",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "GEMINOR": {
+      "brand_family": "GEMINOR",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg) + Metformin (500mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Diarrhea Flatulence",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "OLEANZ": {
+      "brand_family": "OLEANZ",
+      "canonical_salt": "Olanzapine",
+      "sample_composition": "Olanzapine (10mg)",
+      "sample_uses": "Treatment of SchizophreniaTreatment of Mania",
+      "sample_side_effects": "Dizziness Sleepiness Orthostatic hypotension sudden lowering of blood pressure on standing Dryness in mouth Weight gain Increased prolactin level in blood Constipation Muscle stiffness Restlessness Tr",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "PRAMIROL": {
+      "brand_family": "PRAMIROL",
+      "canonical_salt": "Pramipexole",
+      "sample_composition": "Pramipexole (3.15mg)",
+      "sample_uses": "Parkinson's disease Restless leg syndrome",
+      "sample_side_effects": "Dizziness Sleepiness Nausea Dryness in mouth Fatigue Hallucination Constipation Peripheral edema Muscle spasm",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "QUTAN": {
+      "brand_family": "QUTAN",
+      "canonical_salt": "Quetiapine",
+      "sample_composition": "Quetiapine (400mg)",
+      "sample_uses": "Treatment of SchizophreniaTreatment of Mania",
+      "sample_side_effects": "Dizziness Dryness in mouth Sleepiness Constipation Fatigue High blood pressure Orthostatic hypotension sudden lowering of blood pressure on standing Dyslipidemia",
+      "n_train": 8,
+      "n_val": 2
+    },
+    "GLUCONORM-G": {
+      "brand_family": "GLUCONORM-G",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (4mg) + Metformin (500mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Diarrhea Flatulence",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "LAMITOR": {
+      "brand_family": "LAMITOR",
+      "canonical_salt": "Lamotrigine",
+      "sample_composition": "Lamotrigine (50mg)",
+      "sample_uses": "Epilepsy/Seizures Bipolar disorder",
+      "sample_side_effects": "Skin rash Headache Nausea Vomiting Dryness in mouth Insomnia difficulty in sleeping Sleepiness Dizziness Back pain Abdominal pain Blurred vision Double vision Impaired coordination Nasal congestion st",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "QUTIPIN": {
+      "brand_family": "QUTIPIN",
+      "canonical_salt": "Quetiapine",
+      "sample_composition": "Quetiapine (300mg)",
+      "sample_uses": "Treatment of SchizophreniaTreatment of Mania",
+      "sample_side_effects": "Dizziness Dryness in mouth Sleepiness Constipation Fatigue High blood pressure Orthostatic hypotension sudden lowering of blood pressure on standing Dyslipidemia",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "SIZODON": {
+      "brand_family": "SIZODON",
+      "canonical_salt": "Risperidone",
+      "sample_composition": "Risperidone (2mg)",
+      "sample_uses": "Treatment of SchizophreniaTreatment of Mania",
+      "sample_side_effects": "Headache Insomnia difficulty in sleeping Parkinsonism Drowsiness Sedation",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "ZENOXA": {
+      "brand_family": "ZENOXA",
+      "canonical_salt": "Oxcarbazepine",
+      "sample_composition": "Oxcarbazepine (150mg)",
+      "sample_uses": "Epilepsy/Seizures",
+      "sample_side_effects": "Headache Nausea Vomiting Fatigue Dizziness Nystagmus involuntary eye movement Tremors Vertigo Drowsiness Abnormality of voluntary movements Abnormal gait Visual disturbance Increased sodium level in b",
+      "n_train": 7,
+      "n_val": 2
+    },
+    "ARIP": {
+      "brand_family": "ARIP",
+      "canonical_salt": "Aripiprazole",
+      "sample_composition": "Aripiprazole (15mg)",
+      "sample_uses": "Schizophrenia Mania",
+      "sample_side_effects": "Akathisia inability to stay still Anxiety Blurred vision Constipation Dizziness Fatigue Headache Increased saliva production Indigestion Insomnia difficulty in sleeping Nausea Parkinsonism Restlessnes",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "ARVAST": {
+      "brand_family": "ARVAST",
+      "canonical_salt": "Fenofibrate",
+      "sample_composition": "Fenofibrate (67mg) + Rosuvastatin (5mg)",
+      "sample_uses": "Treatment of High cholesterolPrevention of Heart attack",
+      "sample_side_effects": "Headache Muscle pain Constipation Abnormal liver function tests Joint pain Elevated creatine kinase Diabetes",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "BETACAP": {
+      "brand_family": "BETACAP",
+      "canonical_salt": "Propranolol",
+      "sample_composition": "Propranolol (40mg) + Flunarizine (5mg)",
+      "sample_uses": "Prevention of Migraine",
+      "sample_side_effects": "Weight gain Slow heart rate Tiredness Depression Drowsiness Abnormal dreams Cold extremities",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "EMBETA": {
+      "brand_family": "EMBETA",
+      "canonical_salt": "Metoprolol Succinate",
+      "sample_composition": "Metoprolol Succinate (11.8mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)Treatment of Angina (heart-related chest pain)Treatment of ArrhythmiaPrevention of Heart attackPrevention of Migraine",
+      "sample_side_effects": "Fatigue Headache Slow heart rate Dizziness Nausea Breathlessness Rash Diarrhea Depression",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "ENCORATE": {
+      "brand_family": "ENCORATE",
+      "canonical_salt": "Sodium Valproate",
+      "sample_composition": "Sodium Valproate (300mg)",
+      "sample_uses": "Epilepsy/SeizuresPrevention of Migraine Bipolar disorder",
+      "sample_side_effects": "Headache Dizziness Blurred vision Nausea Vomiting Sleepiness Hair loss Weight gain Tremors Double vision Impaired coordination Weakness Increased appetite Insomnia difficulty in sleeping Abdominal pai",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "GABAPIN": {
+      "brand_family": "GABAPIN",
+      "canonical_salt": "Gabapentin",
+      "sample_composition": "Gabapentin (300mg)",
+      "sample_uses": "Treatment of Neuropathic painTreatment of Epilepsy/Seizures",
+      "sample_side_effects": "Viral infection Sleepiness Dizziness Impaired coordination Fatigue Fever",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "GEMER": {
+      "brand_family": "GEMER",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg) + Metformin (1000mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Diarrhea Flatulence",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "LEVERA": {
+      "brand_family": "LEVERA",
+      "canonical_salt": "Levetiracetam",
+      "sample_composition": "Levetiracetam (750mg)",
+      "sample_uses": "Treatment of Epilepsy/Seizures",
+      "sample_side_effects": "Sleepiness Dizziness Fatigue Headache Decreased appetite Behavioral changes Aggressive behavior Irritation Agitation Nasal congestion stuffy nose Infection Convulsion Nasopharyngitis inflammation of t",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "OXETOL": {
+      "brand_family": "OXETOL",
+      "canonical_salt": "Oxcarbazepine",
+      "sample_composition": "Oxcarbazepine (300mg)",
+      "sample_uses": "Epilepsy/Seizures",
+      "sample_side_effects": "Headache Nausea Vomiting Fatigue Dizziness Nystagmus involuntary eye movement Tremors Vertigo Drowsiness Abnormality of voluntary movements Abnormal gait Visual disturbance Increased sodium level in b",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "OLMESAR": {
+      "brand_family": "OLMESAR",
+      "canonical_salt": "Hydrochlorothiazide",
+      "sample_composition": "Hydrochlorothiazide (12.5mg) + Olmesartan Medoxomil (40mg)",
+      "sample_uses": "Hypertension (high blood pressure)",
+      "sample_side_effects": "Dizziness Weakness Headache Tiredness Edema swelling Chest pain",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "OLEPTAL": {
+      "brand_family": "OLEPTAL",
+      "canonical_salt": "Oxcarbazepine",
+      "sample_composition": "Oxcarbazepine (600mg)",
+      "sample_uses": "Epilepsy/Seizures",
+      "sample_side_effects": "Headache Nausea Vomiting Fatigue Dizziness Nystagmus involuntary eye movement Tremors Vertigo Drowsiness Abnormality of voluntary movements Abnormal gait Visual disturbance Increased sodium level in b",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "PROLOMET": {
+      "brand_family": "PROLOMET",
+      "canonical_salt": "Metoprolol Succinate",
+      "sample_composition": "Metoprolol Succinate (47.5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)Treatment of Angina (heart-related chest pain)Treatment of ArrhythmiaPrevention of Heart attackPrevention of Migraine",
+      "sample_side_effects": "Fatigue Headache Slow heart rate Dizziness Nausea Breathlessness Rash Diarrhea Depression",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "SUSTEN": {
+      "brand_family": "SUSTEN",
+      "canonical_salt": "Progesterone",
+      "sample_composition": "Progesterone (Natural Micronized) (200mg)",
+      "sample_uses": "Hormone replacement therapyTreatment of Female infertility",
+      "sample_side_effects": "Abdominal pain Nausea Abnormal vaginal bleeding Edema swelling Hair loss Abdominal bloating Headache Breast pain Vomiting Vaginal yeast infection",
+      "n_train": 6,
+      "n_val": 2
+    },
+    "TONACT": {
+      "brand_family": "TONACT",
+      "canonical_salt": "Atorvastatin",
+      "sample_composition": "Atorvastatin (10mg)",
+      "sample_uses": "High cholesterolPrevention of Heart attack",
+      "sample_side_effects": "Dyspepsia Abdominal pain Indigestion Diarrhea Joint pain Nasopharyngitis inflammation of the throat and nasal passages Nausea Pain in extremities Urinary tract infection Abnormal liver function tests",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "AMLODAC": {
+      "brand_family": "AMLODAC",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Amlodipine (5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Sleepiness Ankle swelling Headache Flushing sense of warmth in the face ears neck and trunk Dizziness Tiredness Palpitations Upset stomach Increased potassium level in blood",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "AMLOPRES": {
+      "brand_family": "AMLOPRES",
+      "canonical_salt": "Amlodipine",
+      "sample_composition": "Amlodipine (5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)Prevention of Angina (heart-related chest pain)",
+      "sample_side_effects": "Headache Fatigue Nausea Abdominal pain Sleepiness",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "GLYCIPHAGE": {
+      "brand_family": "GLYCIPHAGE",
+      "canonical_salt": "Metformin",
+      "sample_composition": "Metformin (1000mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Diarrhea Nausea Vomiting Flatulence",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "GLIMY": {
+      "brand_family": "GLIMY",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Dizziness Weakness",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "GENERICART": {
+      "brand_family": "GENERICART",
+      "canonical_salt": "Metformin",
+      "sample_composition": "Metformin (500mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Diarrhea Nausea Vomiting Flatulence",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "LIOFEN": {
+      "brand_family": "LIOFEN",
+      "canonical_salt": "Baclofen",
+      "sample_composition": "Baclofen (10mg)",
+      "sample_uses": "Muscle relaxation",
+      "sample_side_effects": "Dizziness Convulsion Nausea Headache Sedation Hypotension low blood pressure Hypotonia decreased muscle tone Agitation Constipation Increased white blood cell count Chills Urinary retention",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "LAMEZ": {
+      "brand_family": "LAMEZ",
+      "canonical_salt": "Lamotrigine",
+      "sample_composition": "Lamotrigine (50mg)",
+      "sample_uses": "Epilepsy/Seizures Bipolar disorder",
+      "sample_side_effects": "Skin rash Headache Nausea Vomiting Dryness in mouth Insomnia difficulty in sleeping Sleepiness Dizziness Back pain Abdominal pain Blurred vision Double vision Impaired coordination Nasal congestion st",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "MONTEK": {
+      "brand_family": "MONTEK",
+      "canonical_salt": "Bilastine",
+      "sample_composition": "Bilastine (20mg) + Montelukast (10mg)",
+      "sample_uses": "Treatment of Allergic conditions",
+      "sample_side_effects": "Limited data available",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "MET": {
+      "brand_family": "MET",
+      "canonical_salt": "Metoprolol Succinate",
+      "sample_composition": "Metoprolol Succinate (11.8mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)Treatment of Angina (heart-related chest pain)Treatment of ArrhythmiaPrevention of Heart attackPrevention of Migraine",
+      "sample_side_effects": "Fatigue Headache Slow heart rate Dizziness Nausea Breathlessness Rash Diarrhea Depression",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "MONIT": {
+      "brand_family": "MONIT",
+      "canonical_salt": "Nitroglycerin",
+      "sample_composition": "Nitroglycerin (2.6mg)",
+      "sample_uses": "Treatment of Angina (heart-related chest pain)",
+      "sample_side_effects": "Blurred vision Decreased blood pressure Dizziness Headache Increased heart rate Lightheadedness Paresthesia tingling or pricking sensation",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "NICARDIA": {
+      "brand_family": "NICARDIA",
+      "canonical_salt": "Nifedipine",
+      "sample_composition": "Nifedipine (20mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)Prevention of Angina (heart-related chest pain)Prevention of Heart attackPrevention of Stroke",
+      "sample_side_effects": "Dizziness Fatigue Flushing sense of warmth in the face ears neck and trunk Headache Peripheral edema",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "NOVAMOX": {
+      "brand_family": "NOVAMOX",
+      "canonical_salt": "Amoxycillin",
+      "sample_composition": "Amoxycillin  (500mg) +  Clavulanic Acid (125mg)",
+      "sample_uses": "Treatment of Bacterial infections",
+      "sample_side_effects": "Vomiting Nausea Diarrhea Mucocutaneous candidiasis",
+      "n_train": 3,
+      "n_val": 2
+    },
+    "NOVASTAT": {
+      "brand_family": "NOVASTAT",
+      "canonical_salt": "Rosuvastatin",
+      "sample_composition": "Rosuvastatin (10mg)",
+      "sample_uses": "Treatment of High cholesterol Prevention of heart attack and stroke",
+      "sample_side_effects": "Muscle pain Weakness Headache Abdominal pain Dizziness Joint pain Nausea",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "NEXOVAS": {
+      "brand_family": "NEXOVAS",
+      "canonical_salt": "Cilnidipine",
+      "sample_composition": "Cilnidipine (10mg) + Metoprolol Succinate (50mg)",
+      "sample_uses": "Hypertension (high blood pressure)",
+      "sample_side_effects": "Abnormal phosphorous level in blood",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "OLMARK": {
+      "brand_family": "OLMARK",
+      "canonical_salt": "Olmesartan Medoxomil",
+      "sample_composition": "Olmesartan Medoxomil (20mg)",
+      "sample_uses": "Hypertension (high blood pressure) Heart failure Prevention of heart attack and stroke",
+      "sample_side_effects": "Cough Diarrhea Dizziness Flu like symptoms Headache Indigestion Nausea Runny nose Sore throat Stomach pain Blood in urine Chest pain",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "OLMETRACK": {
+      "brand_family": "OLMETRACK",
+      "canonical_salt": "Olmesartan Medoxomil",
+      "sample_composition": "Olmesartan Medoxomil (40mg) + Chlorthalidone (12.5mg)",
+      "sample_uses": "Hypertension (high blood pressure)",
+      "sample_side_effects": "Nausea Taste change Diarrhea Upset stomach Weakness Headache Dizziness Increased blood uric acid Increased blood lipid level Electrolyte imbalance Glucose intolerance Decreased blood pressure",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "PRAMIPEX": {
+      "brand_family": "PRAMIPEX",
+      "canonical_salt": "Pramipexole",
+      "sample_composition": "Pramipexole (1mg)",
+      "sample_uses": "Parkinson's disease Restless leg syndrome",
+      "sample_side_effects": "Dizziness Sleepiness Nausea Dryness in mouth Fatigue Hallucination Constipation Peripheral edema Muscle spasm",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "RISDONE": {
+      "brand_family": "RISDONE",
+      "canonical_salt": "Risperidone",
+      "sample_composition": "Risperidone (1mg)",
+      "sample_uses": "Treatment of SchizophreniaTreatment of Mania",
+      "sample_side_effects": "Headache Insomnia difficulty in sleeping Parkinsonism Drowsiness Sedation",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "ROSUMAC": {
+      "brand_family": "ROSUMAC",
+      "canonical_salt": "Rosuvastatin",
+      "sample_composition": "Rosuvastatin (20mg)",
+      "sample_uses": "Treatment of High cholesterol Prevention of heart attack and stroke",
+      "sample_side_effects": "Muscle pain Weakness Headache Abdominal pain Dizziness Joint pain Nausea",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "ROPARK": {
+      "brand_family": "ROPARK",
+      "canonical_salt": "Ropinirole",
+      "sample_composition": "Ropinirole (4mg)",
+      "sample_uses": "Parkinson's disease Restless leg syndrome",
+      "sample_side_effects": "Headache Dizziness Fainting Sleepiness Vomiting Weakness Nausea Edema swelling Abnormality of voluntary movements Indigestion Hallucination Confusion Viral infection",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "ROMILAST": {
+      "brand_family": "ROMILAST",
+      "canonical_salt": "Montelukast",
+      "sample_composition": "Montelukast (4mg)",
+      "sample_uses": "Treatment of Sneezing and runny nose due to allergies",
+      "sample_side_effects": "Headache Diarrhea Abdominal pain Fever Upper respiratory tract infection",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "SARTEL": {
+      "brand_family": "SARTEL",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Cilnidipine (10mg) + Chlorthalidone (6.25mg)",
+      "sample_uses": "Hypertension (high blood pressure)",
+      "sample_side_effects": "Ankle swelling Headache Dizziness Tiredness Palpitations Sleepiness Increased blood uric acid Glucose intolerance Taste change Flushing sense of warmth in the face ears neck and trunk Upset stomach Al",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "SULPITAC": {
+      "brand_family": "SULPITAC",
+      "canonical_salt": "Amisulpride",
+      "sample_composition": "Amisulpride (200mg)",
+      "sample_uses": "Schizophrenia",
+      "sample_side_effects": "Nausea Vomiting Dryness in mouth Constipation Weight gain Decreased blood pressure Dystonia involuntary muscle contractions Akathisia inability to stay still Parkinsonism Increased prolactin level in ",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "SOLTUS": {
+      "brand_family": "SOLTUS",
+      "canonical_salt": "Amisulpride",
+      "sample_composition": "Amisulpride (50mg)",
+      "sample_uses": "Schizophrenia",
+      "sample_side_effects": "Nausea Vomiting Dryness in mouth Constipation Weight gain Decreased blood pressure Dystonia involuntary muscle contractions Akathisia inability to stay still Parkinsonism Increased prolactin level in ",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "TELMIKIND": {
+      "brand_family": "TELMIKIND",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Metoprolol Succinate (25mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Headache Weakness Dizziness Cold extremities Slow heart rate Increased potassium level in blood Numbness of extremity Decreased blood pressure",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "TELVAS": {
+      "brand_family": "TELVAS",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg) + Hydrochlorothiazide (12.5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Fatigue Dizziness Nausea Diarrhea Sinus inflammation Flu like symptoms Upper respiratory tract infection",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "TELISTA": {
+      "brand_family": "TELISTA",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure) Prevention of heart attack and strokeTreatment of Heart failure",
+      "sample_side_effects": "Upper respiratory tract infection Sinus infection Back pain Diarrhea",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "TELPRES": {
+      "brand_family": "TELPRES",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (40mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure) Prevention of heart attack and strokeTreatment of Heart failure",
+      "sample_side_effects": "Upper respiratory tract infection Sinus infection Back pain Diarrhea",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "TORLEVA": {
+      "brand_family": "TORLEVA",
+      "canonical_salt": "Levetiracetam",
+      "sample_composition": "Levetiracetam (500mg)",
+      "sample_uses": "Treatment of Epilepsy/Seizures",
+      "sample_side_effects": "Sleepiness Dizziness Fatigue Headache Decreased appetite Behavioral changes Aggressive behavior Irritation Agitation Nasal congestion stuffy nose Infection Convulsion Nasopharyngitis inflammation of t",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "TELMIJUB": {
+      "brand_family": "TELMIJUB",
+      "canonical_salt": "Telmisartan",
+      "sample_composition": "Telmisartan (80mg) + Amlodipine (5mg)",
+      "sample_uses": "Treatment of Hypertension (high blood pressure)",
+      "sample_side_effects": "Sleepiness Ankle swelling Headache Flushing sense of warmth in the face ears neck and trunk Dizziness Tiredness Palpitations Upset stomach Increased potassium level in blood",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "XARELTO": {
+      "brand_family": "XARELTO",
+      "canonical_salt": "Rivaroxaban",
+      "sample_composition": "Rivaroxaban (20mg)",
+      "sample_uses": "Treatment and prevention of Blood clots",
+      "sample_side_effects": "Bleeding",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "ZIFI": {
+      "brand_family": "ZIFI",
+      "canonical_salt": "Cefixime",
+      "sample_composition": "Cefixime (100mg)",
+      "sample_uses": "Treatment of Bacterial infections",
+      "sample_side_effects": "Nausea Stomach pain Indigestion Diarrhea",
+      "n_train": 5,
+      "n_val": 2
+    },
+    "AZEE": {
+      "brand_family": "AZEE",
+      "canonical_salt": "Azithromycin",
+      "sample_composition": "Azithromycin (250mg)",
+      "sample_uses": "Treatment of Bacterial infections",
+      "sample_side_effects": "Nausea Abdominal pain Diarrhea",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "AZTOR": {
+      "brand_family": "AZTOR",
+      "canonical_salt": "Atorvastatin",
+      "sample_composition": "Atorvastatin (10mg) + Ezetimibe (10mg)",
+      "sample_uses": "High cholesterol",
+      "sample_side_effects": "Nausea Muscle pain Increased transaminase level in blood Upper respiratory tract infection",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "AMNURITE": {
+      "brand_family": "AMNURITE",
+      "canonical_salt": "Amitriptyline",
+      "sample_composition": "Amitriptyline (5mg) + Methylcobalamin (1500mcg)",
+      "sample_uses": "Neuropathic pain",
+      "sample_side_effects": "Constipation Difficulty in urination Weight gain Dryness in mouth Orthostatic hypotension sudden lowering of blood pressure on standing Drowsiness Blurred vision Increased heart rate",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "AMAZEO": {
+      "brand_family": "AMAZEO",
+      "canonical_salt": "Amisulpride",
+      "sample_composition": "Amisulpride (200mg)",
+      "sample_uses": "Schizophrenia",
+      "sample_side_effects": "Nausea Vomiting Dryness in mouth Constipation Weight gain Decreased blood pressure Dystonia involuntary muscle contractions Akathisia inability to stay still Parkinsonism Increased prolactin level in ",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "EXERMET": {
+      "brand_family": "EXERMET",
+      "canonical_salt": "Metformin",
+      "sample_composition": "Metformin (500mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Diarrhea Nausea Vomiting Flatulence",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "GESTOFIT": {
+      "brand_family": "GESTOFIT",
+      "canonical_salt": "Progesterone",
+      "sample_composition": "Progesterone (Natural Micronized) (400mg)",
+      "sample_uses": "Hormone replacement therapyTreatment of Female infertility",
+      "sample_side_effects": "Abdominal pain Nausea Abnormal vaginal bleeding Edema swelling Hair loss Abdominal bloating Headache Breast pain Vomiting Vaginal yeast infection",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "GABAWIN": {
+      "brand_family": "GABAWIN",
+      "canonical_salt": "Methylcobalamin",
+      "sample_composition": "Methylcobalamin (500mcg) + Pregabalin (25mg)",
+      "sample_uses": "Treatment of Neuropathic pain",
+      "sample_side_effects": "Dizziness Sleepiness Tiredness Uncoordinated body movements",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "GEPRIDE": {
+      "brand_family": "GEPRIDE",
+      "canonical_salt": "Glimepiride",
+      "sample_composition": "Glimepiride (2mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Headache Nausea Dizziness Weakness",
+      "n_train": 4,
+      "n_val": 2
+    },
+    "GLYCINORM": {
+      "brand_family": "GLYCINORM",
+      "canonical_salt": "Gliclazide",
+      "sample_composition": "Gliclazide (30mg)",
+      "sample_uses": "Treatment of Type 2 diabetes mellitus",
+      "sample_side_effects": "Hypoglycemia low blood glucose level Weight gain Flatulence Diarrhea Headache Nausea Dizziness",
+      "n_train": 4,
+      "n_val": 2
+    }
+  },
+  "val_top1": 59.15,
+  "val_top3": 73.71,
+  "best_epoch": 16
+}

@@ -10,6 +10,10 @@ import cv2
 import numpy as np
 from PIL import Image, ImageEnhance, ImageOps
 
+MAX_IMAGE_BYTES = 15 * 1024 * 1024
+MAX_IMAGE_PIXELS = 25_000_000
+Image.MAX_IMAGE_PIXELS = MAX_IMAGE_PIXELS
+
 
 @dataclass
 class PreprocessResult:
@@ -30,9 +34,13 @@ def edit_image_bytes(
     contrast: float = 1.0,
 ) -> bytes:
     """Apply clockwise rotation, percentage crop, brightness, and contrast using Pillow."""
+    if len(image_bytes) > MAX_IMAGE_BYTES:
+        raise ValueError("Image is too large (max 15 MB). Please upload a smaller photo.")
     try:
         with Image.open(io.BytesIO(image_bytes)) as opened:
             im = ImageOps.exif_transpose(opened).convert("RGB")
+    except Image.DecompressionBombError as exc:
+        raise ValueError("Image dimensions are too large. Please upload a standard photo.") from exc
     except Exception as exc:
         raise ValueError("Could not decode image bytes. Please upload a valid PNG/JPG/WEBP photo.") from exc
 
@@ -69,10 +77,14 @@ def edit_image_bytes(
 def _to_rgb_array(image_input: bytes | np.ndarray | Image.Image) -> np.ndarray:
     """Decode bytes, PIL Image, or numpy array into an RGB uint8 ndarray."""
     if isinstance(image_input, (bytes, bytearray)):
+        if len(image_input) > MAX_IMAGE_BYTES:
+            raise ValueError("Image is too large (max 15 MB). Please upload a smaller photo.")
         buf = np.frombuffer(image_input, dtype=np.uint8)
         bgr = cv2.imdecode(buf, cv2.IMREAD_COLOR)
         if bgr is None:
             raise ValueError("Could not decode image bytes. Please upload a valid PNG/JPG/WEBP photo.")
+        if bgr.shape[0] * bgr.shape[1] > MAX_IMAGE_PIXELS:
+            raise ValueError("Image dimensions are too large. Please upload a standard photo.")
         return cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
     if isinstance(image_input, Image.Image):
         img = ImageOps.exif_transpose(image_input).convert("RGB")

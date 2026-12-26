@@ -606,8 +606,9 @@ def _browser_speech_fallback(text: str, lang: str) -> None:
 
     tag_map = {"en": "en-IN", "hi": "hi-IN", "mr": "mr-IN"}
     segs = [[seg, tag_map.get(seg_lang, "en-IN")] for seg, seg_lang in split_tts_segments(text, lang)]
+    segs_attr = html.escape(json.dumps(segs), quote=True)
     components.html(
-        f"""<button onclick="const segs={json.dumps(segs)};speechSynthesis.cancel();
+        f"""<button onclick="const segs={segs_attr};speechSynthesis.cancel();
         segs.forEach(([t,l])=>{{const u=new SpeechSynthesisUtterance(t);u.lang=l;u.rate=1.0;speechSynthesis.speak(u);}});"
         style="background:#fff;color:#0F6E65;border:1.5px solid #0F6E65;border-radius:10px;padding:8px 16px;font-weight:700;cursor:pointer;">
         Read aloud in browser</button>""",
